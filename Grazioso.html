@@ -1,138 +1,318 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Grazioso Salvare Dashboard</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grazioso Salvare Dashboard | CS-499 ePortfolio</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.7;
+            margin: 0;
+            background-color: #f3f6fa;
+            color: #263445;
+        }
+
+        header {
+            background-color: #102a43;
+            color: white;
+            padding: 35px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin-bottom: 8px;
+        }
+
+        nav {
+            background-color: #243b53;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 12px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            background-color: white;
+            padding: 25px;
+            margin-bottom: 22px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+        }
+
+        h2, h3 {
+            color: #102a43;
+        }
+
+        a {
+            color: #1769aa;
+        }
+
+        footer {
+            background-color: #102a43;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 35px;
+        }
+
+        @media (max-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 5px;
+            }
+
+            section {
+                padding: 18px;
+            }
+        }
+    </style>
 </head>
 
 <body>
 
-<h1>Grazioso Salvare Animal Shelter Dashboard</h1>
+<header>
+    <h1>Grazioso Salvare Animal Shelter Dashboard</h1>
+    <p>CS-340: Client/Server Development</p>
+    <p>CS-499 Computer Science ePortfolio</p>
+</header>
 
-<h2>Software Engineering and Database Development</h2>
+<nav>
+    <a href="index.html">Home</a>
+    <a href="inventory.html">Inventory Tracker</a>
+    <a href="abcu.html">ABCU Course Planner</a>
+</nav>
 
-<h3>Artifact Description</h3>
+<main>
 
-<p>
-The Grazioso Salvare Animal Shelter Dashboard was originally
-developed in CS-340: Client/Server Development. The application
-uses Python, MongoDB, and Dash to provide an interactive
-dashboard for analyzing animal shelter data. The original
-project demonstrated database integration, CRUD operations,
-data filtering, and visualization. The artifact was selected
-for this category because it demonstrates database-driven
-application development, software design, and the use of
-computing technologies to address real-world organizational
-needs.
-</p>
+    <section>
+        <h2>Artifact Description</h2>
 
-<h3>Justification for Inclusion</h3>
+        <p>
+            The Grazioso Salvare Animal Shelter Dashboard was
+            originally developed in CS-340: Client/Server
+            Development. The application uses Python, MongoDB,
+            and Dash to provide an interactive dashboard for
+            working with animal shelter data.
+        </p>
 
-<p>
-This artifact was selected because it demonstrates my ability
-to develop and enhance a database-driven software application.
-The project combines Python programming, MongoDB database
-operations, and interactive data visualization. The enhancement
-process provided an opportunity to improve the application's
-functionality, organization, reliability, and ability to present
-useful information to users. It also demonstrates my ability
-to work with existing software and adapt it to a standalone
-development environment.
-</p>
+        <p>
+            The dashboard connects to a MongoDB database through
+            a Python CRUD module and provides users with animal
+            data filtering and visualizations. Its features
+            include rescue-category filters, a data table, a
+            geographic map, and a pie chart. This artifact
+            demonstrates database integration, application
+            development, and the presentation of information
+            through interactive visual tools.
+        </p>
+    </section>
 
-<h3>Code Review Findings</h3>
+    <section>
+        <h2>Justification for Inclusion</h2>
 
-<p>
-The code review identified opportunities to improve the
-application's database connectivity, filtering functionality,
-data handling, and overall reliability. The original project
-depended on a preconfigured development environment and
-database. Additional improvements were needed to make the
-application operate independently in a local environment.
-The review also identified opportunities to expand reporting,
-improve input validation, and strengthen error handling.
-</p>
+        <p>
+            This artifact was selected because it demonstrates
+            my ability to develop and maintain a database-driven
+            software application. The project combines Python
+            programming, MongoDB database operations, and
+            interactive data visualization.
+        </p>
 
-<h3>Enhancement Description</h3>
+        <p>
+            The enhancement process required me to work with
+            an existing application, recreate its development
+            environment, restore its database, and troubleshoot
+            issues that affected its functionality. This work
+            demonstrates practical software engineering and
+            database development skills.
+        </p>
+    </section>
 
-<p>
-The enhancement focused on migrating the application into a
-standalone local development environment. MongoDB was installed
-locally, the animal shelter dataset was restored, and the
-database was configured to support the dashboard.
+    <section>
+        <h2>Code Review Findings</h2>
 
-Additional improvements included enhanced filtering options
-for different animal rescue categories, expanded reporting
-and data visualization, improved data handling, and stronger
-error handling and validation. These changes improved the
-application's functionality and made it easier to maintain
-and operate independently.
-</p>
+        <p>
+            The code review identified opportunities to improve
+            the application's database connectivity, local
+            environment configuration, and dashboard data
+            handling. The original project depended on a
+            preconfigured development environment and database,
+            which made it difficult to maintain the application
+            independently.
+        </p>
 
-<h3>Reflection</h3>
+        <p>
+            Additional issues became apparent while rebuilding
+            the project. These included problems with restoring
+            CSV data, configuring the local database connection,
+            installing application dependencies, and displaying
+            map information from the dashboard's dataset.
+            These findings guided the enhancement process.
+        </p>
+    </section>
 
-<p>
-Enhancing this artifact strengthened my understanding of
-database integration, Python application development, and
-software maintenance. One of the biggest challenges was
-recreating the original development environment after losing
-access to the preconfigured virtual environment and database.
-I had to install and configure MongoDB locally, restore the
-animal shelter dataset, and troubleshoot database connectivity
-and application dependencies.
+    <section>
+        <h2>Enhancements Implemented</h2>
 
-Another challenge involved correcting issues with the
-dashboard's data handling and visualization components.
-Through testing and debugging, I was able to restore the
-application's functionality and verify that the filtering
-and reporting features worked correctly. This experience
-reinforced the importance of adaptability, troubleshooting,
-validation, and testing when maintaining and enhancing
-existing software.
-</p>
+        <p>
+            The primary enhancement focused on migrating the
+            application into a standalone local development
+            environment and restoring its functionality.
+            The completed improvements included:
+        </p>
 
-<h3>Skills Demonstrated</h3>
+        <ul>
+            <li>
+                Installed and configured MongoDB locally to
+                replace reliance on the original preconfigured
+                database environment.
+            </li>
+            <li>
+                Restored the animal shelter dataset into the
+                local MongoDB database.
+            </li>
+            <li>
+                Corrected CSV import handling to properly
+                recognize the dataset's column headers.
+            </li>
+            <li>
+                Updated animal age information using a
+                separate Python script.
+            </li>
+            <li>
+                Reconnected the dashboard to the local database
+                through the Python CRUD module.
+            </li>
+            <li>
+                Verified the Water Rescue, Mountain/Wilderness
+                Rescue, and Disaster/Tracking filters.
+            </li>
+            <li>
+                Corrected the dashboard's map data handling
+                so geographic information displays properly.
+            </li>
+            <li>
+                Restored and tested the pie chart visualization.
+            </li>
+            <li>
+                Installed required Python dependencies and
+                resolved application startup issues.
+            </li>
+        </ul>
+    </section>
 
-<ul>
-<li>Python Application Development</li>
-<li>MongoDB Database Integration</li>
-<li>CRUD Operations</li>
-<li>Database Management and Data Restoration</li>
-<li>Interactive Dashboard Development</li>
-<li>Data Filtering and Validation</li>
-<li>Data Visualization</li>
-<li>Error Handling and Debugging</li>
-<li>Software Testing and Maintenance</li>
-<li>Development Environment Configuration</li>
-</ul>
+    <section>
+        <h2>Reflection</h2>
 
-<h3>Course Outcomes Supported</h3>
+        <p>
+            Enhancing this artifact strengthened my understanding
+            of database integration, Python application development,
+            and software maintenance. One of the biggest challenges
+            was recreating the original development environment
+            after losing access to the preconfigured virtual
+            environment and database.
+        </p>
 
-<p>
-This artifact supports Outcomes 2, 4, and 5 through the
-development and presentation of a functional software
-application, the use of appropriate computing tools and
-techniques to address organizational needs, and the application
-of validation and reliability practices to improve software
-quality. The project also demonstrates the importance of
-maintaining dependable database operations and handling
-application data appropriately.
-</p>
+        <p>
+            I had to install and configure MongoDB locally,
+            restore the animal shelter dataset, correct issues
+            with CSV import handling, and reconnect the dashboard
+            to the database. I also worked through application
+            dependency issues and corrected a problem with the
+            dashboard's map data handling.
+        </p>
 
-<h3>Artifact Files</h3>
+        <p>
+            Testing the filters, map, and pie chart helped me
+            verify that the dashboard was functioning correctly
+            in the new environment. This experience reinforced
+            the importance of understanding how different
+            application components depend on one another.
+            It also improved my ability to troubleshoot
+            unfamiliar environments, maintain existing software,
+            and verify application functionality through testing.
+        </p>
+    </section>
 
-<ul>
-<li>
-<a href="./artifacts/Grazioso%20Salvare/Grazioso%20Project-GitHub.zip">
-Download Grazioso Salvare Dashboard Source Code
-</a>
-</li>
-</ul>
+    <section>
+        <h2>Skills Demonstrated</h2>
 
-<p>
-<a href="index.html">Return to Home</a>
-</p>
+        <ul>
+            <li>Python Application Development</li>
+            <li>MongoDB Database Integration</li>
+            <li>CRUD Operations</li>
+            <li>Database Management and Data Restoration</li>
+            <li>CSV Data Processing</li>
+            <li>Interactive Dashboard Development</li>
+            <li>Data Filtering and Visualization</li>
+            <li>Application Configuration</li>
+            <li>Debugging and Software Testing</li>
+            <li>Software Maintenance and Troubleshooting</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Course Outcomes Supported</h2>
+
+        <p>
+            This artifact primarily supports Outcomes 2 and 4.
+            Outcome 2 is demonstrated through the use of an
+            interactive dashboard to organize and communicate
+            information through tables, maps, and charts.
+            Outcome 4 is demonstrated through the use of Python,
+            MongoDB, Dash, and database development techniques
+            to restore and improve an existing software
+            application.
+        </p>
+    </section>
+
+    <section>
+        <h2>Artifact Files</h2>
+
+        <p>
+            The enhanced Grazioso Salvare Dashboard project
+            files are available in the downloadable archive.
+            The project includes the Python dashboard,
+            database CRUD module, dataset, and supporting files.
+        </p>
+
+        <ul>
+            <li>
+                <a href="./artifacts/Grazioso%20Salvare/Grazioso%20Project-GitHub.zip">
+                    Download Enhanced Grazioso Salvare Dashboard (ZIP)
+                </a>
+            </li>
+        </ul>
+    </section>
+
+    <section>
+        <p>
+            <a href="index.html">Return to ePortfolio Home</a>
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    <p>CS-499 Computer Science ePortfolio</p>
+</footer>
 
 </body>
 </html>
-
