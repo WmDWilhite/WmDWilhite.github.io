@@ -1,81 +1,401 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Inventory Tracker Application</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventory Tracker Application | William Wilhite</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.7;
+            background-color: #f4f6fa;
+            color: #263445;
+        }
+
+        nav {
+            background-color: #14243a;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        nav .logo {
+            color: white;
+            font-size: 18px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        nav a {
+            color: #dce6f2;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #69a9f5;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #14243a, #244b70);
+            color: white;
+            padding: 65px 8%;
+        }
+
+        .hero-content {
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .eyebrow {
+            color: #8fc3ff;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        .hero h1 {
+            font-size: 38px;
+            margin: 12px 0;
+        }
+
+        .hero p {
+            color: #dce6f2;
+            max-width: 750px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 45px 25px;
+        }
+
+        .section {
+            background-color: white;
+            padding: 30px;
+            margin-bottom: 25px;
+            border-radius: 9px;
+            box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        h2 {
+            color: #14243a;
+            font-size: 23px;
+            margin-bottom: 15px;
+        }
+
+        h3 {
+            color: #244b70;
+            margin: 18px 0 8px;
+        }
+
+        p {
+            margin-bottom: 12px;
+        }
+
+        ul {
+            padding-left: 25px;
+        }
+
+        li {
+            margin-bottom: 7px;
+        }
+
+        .highlight {
+            border-left: 5px solid #398bd7;
+        }
+
+        .course-outcomes {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 18px;
+        }
+
+        .outcome {
+            background-color: #f0f5fa;
+            padding: 18px;
+            border-radius: 7px;
+        }
+
+        .outcome strong {
+            color: #287cc3;
+            display: block;
+            margin-bottom: 6px;
+        }
+
+        .artifact-link {
+            display: inline-block;
+            background-color: #244b70;
+            color: white;
+            padding: 12px 22px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        .artifact-link:hover {
+            background-color: #3284d5;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 10px;
+            color: #287cc3;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .back-link:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            background-color: #14243a;
+            color: #dce6f2;
+            text-align: center;
+            padding: 25px;
+            font-size: 13px;
+        }
+
+        @media (max-width: 650px) {
+            nav {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            nav a {
+                margin: 0 8px;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+
+            .section {
+                padding: 22px;
+            }
+        }
+    </style>
 </head>
 
 <body>
 
-<h1>Inventory Tracker Application</h1>
+    <nav>
+        <div class="logo">WILLIAM WILHITE</div>
+        <div>
+            <a href="index.html">Home</a>
+            <a href="index.html#artifacts">Artifacts</a>
+        </div>
+    </nav>
 
-<h2>Software Engineering and Design</h2>
+    <header class="hero">
+        <div class="hero-content">
+            <div class="eyebrow">CS-360 | Software Engineering and Design</div>
+            <h1>Inventory Tracker Application</h1>
+            <p>
+                An enhanced Android inventory management application
+                demonstrating mobile development, object-oriented design,
+                database integration, and software quality improvements.
+            </p>
+        </div>
+    </header>
 
-<h3>Artifact Description</h3>
+    <main class="container">
 
-<p>
-The Inventory Tracker Application was originally developed in
-CS-360 Mobile Architecture and Programming.
-The application allows users to create accounts,
-authenticate into the system, and manage inventory
-records using an SQLite database.
-</p>
+        <section class="section">
+            <h2>Artifact Description</h2>
+            <p>
+                The Inventory Tracker Application was originally developed
+                in CS-360, Mobile Architecture and Programming. This Android
+                application allows users to create accounts, authenticate
+                into the system, and manage inventory records using an
+                SQLite database.
+            </p>
+            <p>
+                The original application demonstrated mobile application
+                development, object-oriented programming, database
+                integration, and user interaction through an Android interface.
+            </p>
+        </section>
 
-<h3>Original Artifact</h3>
+        <section class="section">
+            <h2>Original Artifact</h2>
+            <p>
+                The original application supported account creation,
+                login functionality, inventory management, SQLite database
+                operations, and SMS permission functionality. Its database
+                stored user and inventory information, allowing users to
+                manage records through the mobile application.
+            </p>
+        </section>
 
-<p>
-The application supports account creation, login,
-inventory management, SQLite database integration,
-and SMS permission functionality.
-</p>
+        <section class="section">
+            <h2>Justification for Inclusion</h2>
+            <p>
+                I selected this artifact because it demonstrates my
+                understanding of software engineering and mobile
+                application development. It combines user interface
+                design, object-oriented programming, database operations,
+                and application functionality into a single project.
+            </p>
+            <p>
+                Enhancing this application allowed me to build upon
+                its original functionality while improving usability,
+                data handling, validation, and the overall user experience.
+            </p>
+        </section>
 
-<h3>Code Review Findings</h3>
+        <section class="section">
+            <h2>Code Review Findings</h2>
+            <p>
+                The original application provided a functional foundation
+                for inventory management. The code review identified
+                opportunities to improve how users searched and filtered
+                inventory, monitored stock levels, and viewed inventory
+                information.
+            </p>
+            <p>
+                Additional opportunities included strengthening input
+                validation, improving error handling, and expanding
+                the application's reporting capabilities.
+            </p>
+        </section>
 
-<p>
-The code review identified several strengths including
-object-oriented design, database integration,
-mobile application architecture, and modular organization.
-The review also identified opportunities for improvement,
-including inventory search functionality, filtering,
-low-stock monitoring, and notification integration.
-</p>
+        <section class="section highlight">
+            <h2>Enhancements Implemented</h2>
+            <p>
+                I enhanced the application by adding functionality that
+                makes inventory management more useful and reliable.
+                The completed improvements include:
+            </p>
+            <ul>
+                <li>Search functionality using item names and descriptions.</li>
+                <li>Inventory filtering by all items, in-stock items, and out-of-stock items.</li>
+                <li>Alphabetical sorting of inventory records.</li>
+                <li>Input validation to prevent invalid inventory quantities, including negative values.</li>
+                <li>Low-stock monitoring that identifies items with quantities of three or fewer.</li>
+                <li>An inventory report displaying total items, total quantities, and stock status.</li>
+                <li>Improved database error handling and logging.</li>
+            </ul>
+            <p>
+                These enhancements improve the application's usability,
+                reliability, and ability to provide useful inventory
+                information to its users.
+            </p>
+        </section>
 
-<h3>Planned Enhancement</h3>
+        <section class="section">
+            <h2>Reflection</h2>
+            <p>
+                Enhancing the Inventory Tracker Application helped me
+                better understand how individual software components
+                work together to create a more complete and useful
+                application. Rather than focusing only on adding features,
+                I learned to consider how improvements affect usability,
+                data accuracy, and overall application reliability.
+            </p>
+            <p>
+                One of the challenges was implementing new functionality
+                without disrupting the application's existing database
+                operations and user interface. I had to troubleshoot
+                issues, test changes, and make adjustments to ensure
+                that the enhancements worked correctly.
+            </p>
+            <p>
+                Through this process, I strengthened my skills in
+                Android development, SQLite database management,
+                input validation, debugging, and software testing.
+                The completed application provides more useful
+                inventory management capabilities than the original
+                version.
+            </p>
+        </section>
 
-<p>
-The enhancement focuses on implementing inventory search,
-inventory filtering, low-stock monitoring, and automated
-SMS notifications. These enhancements improve usability,
-maintainability, and inventory management capabilities.
-</p>
+        <section class="section">
+            <h2>Skills Demonstrated</h2>
+            <ul>
+                <li>Object-Oriented Programming and Software Design</li>
+                <li>Android Mobile Application Development</li>
+                <li>SQLite Database Integration and Management</li>
+                <li>Search, Filtering, and Sorting</li>
+                <li>Input Validation and Data Integrity</li>
+                <li>Error Handling and Logging</li>
+                <li>Software Testing and Debugging</li>
+                <li>User Interface and User Experience Improvements</li>
+            </ul>
+        </section>
 
-<h3>Skills Demonstrated</h3>
+        <section class="section">
+            <h2>Course Outcomes Supported</h2>
+            <p>
+                This artifact contributes to the following CS-499
+                course outcomes through its completed enhancements:
+            </p>
 
-<ul>
-    <li>Object-Oriented Design</li>
-    <li>Software Architecture</li>
-    <li>Mobile Application Development</li>
-    <li>SQLite Database Integration</li>
-    <li>Input Validation</li>
-    <li>Testing and Debugging</li>
-</ul>
+            <div class="course-outcomes">
+                <div class="outcome">
+                    <strong>Outcome 2</strong>
+                    Clear and usable application interfaces that help
+                    users interact with inventory information.
+                </div>
 
-<h3>Course Outcomes</h3>
+                <div class="outcome">
+                    <strong>Outcome 3</strong>
+                    Search, filtering, and sorting techniques used
+                    to organize and retrieve inventory records.
+                </div>
 
-<p>
-This enhancement supports Outcomes 2, 3, 4, and 5.
-</p>
+                <div class="outcome">
+                    <strong>Outcome 4</strong>
+                    Use of Android development tools, SQLite, and
+                    software engineering techniques to improve
+                    application functionality.
+                </div>
 
-<h3>Artifact Files</h3>
+                <div class="outcome">
+                    <strong>Outcome 5</strong>
+                    Input validation, data integrity, and error
+                    handling to help protect application data
+                    and improve reliability.
+                </div>
+            </div>
+        </section>
 
-<p>
-<a href="artifacts/inventory-tracker/InventoryTracker_Mod3.zip">
-Download Inventory Tracker Source Code
-</a>
-</p>
+        <section class="section">
+            <h2>Artifact Files</h2>
+            <p>
+                The project source code is available below.
+            </p>
 
-<p>
-<a href="index.html">Return to Home</a>
-</p>
+            <a class="artifact-link"
+               href="artifacts/inventory-tracker/InventoryTracker_Mod3.zip">
+                Download Inventory Tracker Source Code
+            </a>
+        </section>
+
+        <a class="back-link" href="index.html">← Return to ePortfolio Home</a>
+
+    </main>
+
+    <footer>
+        <p>William Wilhite | Computer Science Capstone | CS-499</p>
+        <p>Southern New Hampshire University</p>
+    </footer>
 
 </body>
 </html>
