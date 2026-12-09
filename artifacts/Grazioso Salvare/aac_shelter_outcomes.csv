@@ -1,0 +1,26 @@
+animal_id,animal_type,breed,name,sex_upon_outcome,age_upon_outcome,outcome_type,outcome_subtype,date_of_birth,location_lat,location_long
+A1001,Dog,Labrador Retriever Mix,Buddy,Intact Female,2 years,Transfer,Partner,2024-01-15,30.2672,-97.7431
+A1002,Dog,Chesapeake Bay Retriever,Scout,Intact Female,3 years,Transfer,Partner,2023-04-10,30.2849,-97.7341
+A1003,Dog,Newfoundland,Bear,Intact Female,4 years,Transfer,Partner,2022-06-20,30.2500,-97.7500
+A1004,Dog,German Shepherd,Max,Intact Male,2 years,Transfer,Partner,2024-02-12,30.3000,-97.7200
+A1005,Dog,Alaskan Malamute,Luna,Intact Male,3 years,Transfer,Partner,2023-03-08,30.3100,-97.7100
+A1006,Dog,Old English Sheepdog,Charlie,Intact Male,5 years,Transfer,Partner,2021-09-17,30.3200,-97.7000
+A1007,Dog,Siberian Husky,Shadow,Intact Male,2 years,Transfer,Partner,2024-05-01,30.3300,-97.6900
+A1008,Dog,Rottweiler,Duke,Intact Male,4 years,Transfer,Partner,2022-08-22,30.3400,-97.6800
+A1009,Dog,Doberman Pinscher,Rex,Intact Male,3 years,Transfer,Partner,2023-07-14,30.3500,-97.6700
+A1010,Dog,Golden Retriever,Sunny,Intact Male,2 years,Transfer,Partner,2024-03-11,30.3600,-97.6600
+A1011,Dog,Bloodhound,Tracker,Intact Male,6 years,Transfer,Partner,2020-11-05,30.3700,-97.6500
+A1012,Dog,Labrador Retriever Mix,Cooper,Neutered Male,1 year,Adoption,Unknown,2025-02-01,30.2600,-97.7400
+A1013,Dog,German Shepherd,Bella,Spayed Female,3 years,Adoption,Unknown,2023-01-20,30.2700,-97.7300
+A1014,Cat,Domestic Shorthair,Whiskers,Neutered Male,2 years,Adoption,Unknown,2024-04-10,30.2800,-97.7200
+A1015,Cat,Domestic Longhair,Mittens,Spayed Female,1 year,Adoption,Unknown,2025-01-12,30.2900,-97.7100
+A1016,Dog,Beagle,Oliver,Neutered Male,4 years,Return to Owner,Unknown,2022-02-18,30.3000,-97.7000
+A1017,Dog,Australian Cattle Dog,Molly,Spayed Female,2 years,Adoption,Unknown,2024-06-15,30.3100,-97.6900
+A1018,Dog,Border Collie,Scout,Neutered Male,3 years,Transfer,Partner,2023-05-25,30.3200,-97.6800
+A1019,Dog,Boxer,Rocky,Intact Male,1 year,Transfer,Partner,2025-01-08,30.3300,-97.6700
+A1020,Dog,Great Pyrenees,Willow,Spayed Female,5 years,Adoption,Unknown,2021-12-03,30.3400,-97.6600
+A1021,Dog,Labrador Retriever Mix,River,Intact Female,18 months,Transfer,Partner,2024-05-15,30.3500,-97.6500
+A1022,Dog,Chesapeake Bay Retriever,Harbor,Intact Female,30 months,Transfer,Partner,2023-05-15,30.3600,-97.6400
+A1023,Dog,Newfoundland,Moose,Intact Female,36 months,Transfer,Partner,2022-05-15,30.3700,-97.6300
+A1024,Dog,German Shepherd,Atlas,Intact Male,24 months,Transfer,Partner,2024-04-15,30.3800,-97.6200
+A1025,Dog,Siberian Husky,Blizzard,Intact Male,48 months,Transfer,Partner,2022-04-15,30.3900,-97.6100
