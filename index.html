@@ -6,255 +6,262 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>William Wilhite | Computer Science ePortfolio</title>
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+    
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
 
-        body {
-            font-family: Arial, Helvetica, sans-serif;
-            line-height: 1.7;
-            background-color: #e9eff3;
-            color: #263445;
-        }
+    body {
+        font-family: Arial, Helvetica, sans-serif;
+        line-height: 1.7;
+        background-color: #E5FFE9;
+        color: #263445;
+    }
 
-        /* Navigation */
+    /* Navigation */
+    nav {
+        background-color: #087F3C;
+        padding: 20px 8%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav .logo {
+        color: white;
+        font-size: 20px;
+        font-weight: bold;
+        letter-spacing: 1px;
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin-left: 22px;
+        font-size: 14px;
+    }
+
+    nav a:hover {
+        color: #76FF03;
+    }
+
+    /* Hero section */
+    .hero {
+        background: linear-gradient(135deg, #087F3C, #00E676);
+        color: white;
+        padding: 85px 8%;
+    }
+
+    .hero-content {
+        max-width: 1000px;
+        margin: auto;
+    }
+
+    .hero .eyebrow {
+        color: #C8FFB0;
+        text-transform: uppercase;
+        letter-spacing: 3px;
+        font-size: 13px;
+        font-weight: bold;
+    }
+
+    .hero h1 {
+        font-size: 46px;
+        line-height: 1.2;
+        margin: 15px 0;
+    }
+
+    .hero p {
+        color: white;
+        max-width: 700px;
+        font-size: 18px;
+    }
+
+    .hero-button {
+        display: inline-block;
+        margin-top: 25px;
+        padding: 12px 24px;
+        background-color: #00C853;
+        color: white;
+        text-decoration: none;
+        border-radius: 5px;
+        font-weight: bold;
+    }
+
+    .hero-button:hover {
+        background-color: #087F3C;
+    }
+
+    /* Main content */
+    .container {
+        max-width: 1100px;
+        margin: auto;
+        padding: 55px 25px;
+    }
+
+    .section-heading {
+        margin-bottom: 25px;
+    }
+
+    .section-heading h2 {
+        color: #087F3C;
+        font-size: 28px;
+        margin-bottom: 8px;
+    }
+
+    .section-heading p {
+        color: #637184;
+    }
+
+    /* Self-assessment */
+    .assessment {
+        background-color: #FAFBF8;
+        padding: 35px;
+        border-radius: 10px;
+        border-left: 5px solid #00C853;
+        box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
+        margin-bottom: 55px;
+    }
+
+    .assessment h2 {
+        color: #087F3C;
+        margin-bottom: 15px;
+    }
+
+    .assessment p {
+        text-indent: 2em;
+        margin-bottom: 20px;
+    }
+
+    .placeholder {
+        background-color: #E5FFE9;
+        border: 1px dashed #79C995;
+        padding: 22px;
+        border-radius: 6px;
+        color: #315B43;
+    }
+
+    /* Project cards */
+    .projects {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 25px;
+    }
+
+    .project-card {
+        background-color: #FAFBF8;
+        padding: 28px;
+        border-radius: 10px;
+        box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
+        border-top: 4px solid #00C853;
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .project-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 22px rgba(0, 0, 0, 0.09);
+    }
+
+    .course-label {
+        color: #00C853;
+        font-size: 12px;
+        font-weight: bold;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+
+    .project-card h3 {
+        color: #087F3C;
+        margin: 12px 0;
+        font-size: 21px;
+    }
+
+    .project-card p {
+        color: #637184;
+        font-size: 14px;
+        min-height: 85px;
+    }
+
+    .project-card a {
+        display: inline-block;
+        margin-top: 18px;
+        color: #087F3C;
+        text-decoration: none;
+        font-weight: bold;
+        font-size: 14px;
+    }
+
+    .project-card a:hover {
+        color: #00C853;
+        text-decoration: underline;
+    }
+
+    /* Code review */
+    .code-review {
+        background-color: #E5FFE9;
+        padding: 35px;
+        border-radius: 10px;
+        margin-top: 55px;
+    }
+
+    .code-review h2 {
+        color: #087F3C;
+        margin-bottom: 12px;
+    }
+
+    .code-review a {
+        display: inline-block;
+        margin-top: 18px;
+        background-color: #00C853;
+        color: white;
+        padding: 11px 22px;
+        border-radius: 5px;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    .code-review a:hover {
+        background-color: #087F3C;
+    }
+
+    /* Footer */
+    footer {
+        background-color: #087F3C;
+        color: white;
+        text-align: center;
+        padding: 28px 15px;
+        font-size: 13px;
+    }
+
+    @media (max-width: 650px) {
         nav {
-            background-color: #14243a;
-            padding: 20px 8%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 15px;
-        }
-
-        nav .logo {
-            color: white;
-            font-size: 20px;
-            font-weight: bold;
-            letter-spacing: 1px;
+            flex-direction: column;
+            text-align: center;
         }
 
         nav a {
-            color: #dce6f2;
-            text-decoration: none;
-            margin-left: 22px;
-            font-size: 14px;
+            margin: 0 8px;
         }
 
-        nav a:hover {
-            color: #69a9f5;
-        }
-
-        /* Hero section */
         .hero {
-            background: linear-gradient(135deg, #14243a, #244b70);
-            color: white;
-            padding: 85px 8%;
-        }
-
-        .hero-content {
-            max-width: 1000px;
-            margin: auto;
-        }
-
-        .hero .eyebrow {
-            color: #8fc3ff;
-            text-transform: uppercase;
-            letter-spacing: 3px;
-            font-size: 13px;
-            font-weight: bold;
+            padding: 60px 7%;
         }
 
         .hero h1 {
-            font-size: 46px;
-            line-height: 1.2;
-            margin: 15px 0;
+            font-size: 34px;
         }
 
-        .hero p {
-            color: #dce6f2;
-            max-width: 700px;
-            font-size: 18px;
-        }
-
-        .hero-button {
-            display: inline-block;
-            margin-top: 25px;
-            padding: 12px 24px;
-            background-color: #4b9bea;
-            color: white;
-            text-decoration: none;
-            border-radius: 5px;
-            font-weight: bold;
-        }
-
-        .hero-button:hover {
-            background-color: #3284d5;
-        }
-
-        /* Main content */
-        .container {
-            max-width: 1100px;
-            margin: auto;
-            padding: 55px 25px;
-        }
-
-        .section-heading {
-            margin-bottom: 25px;
-        }
-
-        .section-heading h2 {
-            color: #14243a;
-            font-size: 28px;
-            margin-bottom: 8px;
-        }
-
-        .section-heading p {
-            color: #637184;
-        }
-
-        /* Self-assessment */
         .assessment {
-            background-color: white;
-            padding: 35px;
-            border-radius: 10px;
-            border-left: 5px solid #398bd7;
-            box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
-            margin-bottom: 55px;
+            padding: 24px;
         }
+    }
+</style>
 
-        .assessment h2 {
-            color: #14243a;
-            margin-bottom: 15px;
-        }
-
-        .assessment p {
-            text-indent: 2em;
-            margin-bottom: 20px;
-        }
-
-        .placeholder {
-            background-color: #f0f5fa;
-            border: 1px dashed #8ba8c5;
-            padding: 22px;
-            border-radius: 6px;
-            color: #536b83;
-        }
-
-        /* Project cards */
-        .projects {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 25px;
-        }
-
-        .project-card {
-            background-color: white;
-            padding: 28px;
-            border-radius: 10px;
-            box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
-            border-top: 4px solid #398bd7;
-            transition: transform 0.2s ease, box-shadow 0.2s ease;
-        }
-
-        .project-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 8px 22px rgba(0, 0, 0, 0.09);
-        }
-
-        .course-label {
-            color: #398bd7;
-            font-size: 12px;
-            font-weight: bold;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-        }
-
-        .project-card h3 {
-            color: #14243a;
-            margin: 12px 0;
-            font-size: 21px;
-        }
-
-        .project-card p {
-            color: #637184;
-            font-size: 14px;
-            min-height: 85px;
-        }
-
-        .project-card a {
-            display: inline-block;
-            margin-top: 18px;
-            color: #287cc3;
-            text-decoration: none;
-            font-weight: bold;
-            font-size: 14px;
-        }
-
-        .project-card a:hover {
-            text-decoration: underline;
-        }
-
-        /* Code review */
-        .code-review {
-            background-color: #e8f0f8;
-            padding: 35px;
-            border-radius: 10px;
-            margin-top: 55px;
-        }
-
-        .code-review h2 {
-            color: #14243a;
-            margin-bottom: 12px;
-        }
-
-        .code-review a {
-            display: inline-block;
-            margin-top: 18px;
-            background-color: #244b70;
-            color: white;
-            padding: 11px 22px;
-            border-radius: 5px;
-            text-decoration: none;
-            font-weight: bold;
-        }
-
-        /* Footer */
-        footer {
-            background-color: #14243a;
-            color: #dce6f2;
-            text-align: center;
-            padding: 28px 15px;
-            font-size: 13px;
-        }
-
-        @media (max-width: 650px) {
-            nav {
-                flex-direction: column;
-                text-align: center;
-            }
-
-            nav a {
-                margin: 0 8px;
-            }
-
-            .hero {
-                padding: 60px 7%;
-            }
-
-            .hero h1 {
-                font-size: 34px;
-            }
-
-            .assessment {
-                padding: 24px;
-            }
-        }
-    </style>
 </head>
 
 <body>
