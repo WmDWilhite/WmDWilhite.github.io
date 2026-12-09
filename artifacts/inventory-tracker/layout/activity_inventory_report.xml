@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Inventory Report"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="24dp"/>
+
+        <TextView
+            android:id="@+id/textTotalItems"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Total Inventory Records: 0"
+            android:textSize="18sp"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/textTotalQuantity"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Total Units in Inventory: 0"
+            android:textSize="18sp"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/textInStock"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Items In Stock: 0"
+            android:textSize="18sp"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/textOutOfStock"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Items Out of Stock: 0"
+            android:textSize="18sp"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/textLowStock"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Low Stock Items: 0"
+            android:textSize="18sp"
+            android:padding="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Inventory Details"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:id="@+id/textInventoryDetails"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Inventory details will appear here."
+            android:textSize="16sp"
+            android:padding="12dp"/>
+
+    </LinearLayout>
+
+</ScrollView>
