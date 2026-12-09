@@ -1,27 +1,382 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>William Wilhite ePortfolio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>William Wilhite | Computer Science ePortfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.7;
+            background-color: #f4f6fa;
+            color: #263445;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #14243a;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        nav .logo {
+            color: white;
+            font-size: 20px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        nav a {
+            color: #dce6f2;
+            text-decoration: none;
+            margin-left: 22px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #69a9f5;
+        }
+
+        /* Hero section */
+        .hero {
+            background: linear-gradient(135deg, #14243a, #244b70);
+            color: white;
+            padding: 85px 8%;
+        }
+
+        .hero-content {
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .hero .eyebrow {
+            color: #8fc3ff;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        .hero h1 {
+            font-size: 46px;
+            line-height: 1.2;
+            margin: 15px 0;
+        }
+
+        .hero p {
+            color: #dce6f2;
+            max-width: 700px;
+            font-size: 18px;
+        }
+
+        .hero-button {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 24px;
+            background-color: #4b9bea;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        .hero-button:hover {
+            background-color: #3284d5;
+        }
+
+        /* Main content */
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 55px 25px;
+        }
+
+        .section-heading {
+            margin-bottom: 25px;
+        }
+
+        .section-heading h2 {
+            color: #14243a;
+            font-size: 28px;
+            margin-bottom: 8px;
+        }
+
+        .section-heading p {
+            color: #637184;
+        }
+
+        /* Self-assessment */
+        .assessment {
+            background-color: white;
+            padding: 35px;
+            border-radius: 10px;
+            border-left: 5px solid #398bd7;
+            box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
+            margin-bottom: 55px;
+        }
+
+        .assessment h2 {
+            color: #14243a;
+            margin-bottom: 15px;
+        }
+
+        .placeholder {
+            background-color: #f0f5fa;
+            border: 1px dashed #8ba8c5;
+            padding: 22px;
+            border-radius: 6px;
+            color: #536b83;
+        }
+
+        /* Project cards */
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .project-card {
+            background-color: white;
+            padding: 28px;
+            border-radius: 10px;
+            box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
+            border-top: 4px solid #398bd7;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 22px rgba(0, 0, 0, 0.09);
+        }
+
+        .course-label {
+            color: #398bd7;
+            font-size: 12px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .project-card h3 {
+            color: #14243a;
+            margin: 12px 0;
+            font-size: 21px;
+        }
+
+        .project-card p {
+            color: #637184;
+            font-size: 14px;
+            min-height: 85px;
+        }
+
+        .project-card a {
+            display: inline-block;
+            margin-top: 18px;
+            color: #287cc3;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        .project-card a:hover {
+            text-decoration: underline;
+        }
+
+        /* Code review */
+        .code-review {
+            background-color: #e8f0f8;
+            padding: 35px;
+            border-radius: 10px;
+            margin-top: 55px;
+        }
+
+        .code-review h2 {
+            color: #14243a;
+            margin-bottom: 12px;
+        }
+
+        .code-review a {
+            display: inline-block;
+            margin-top: 18px;
+            background-color: #244b70;
+            color: white;
+            padding: 11px 22px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #14243a;
+            color: #dce6f2;
+            text-align: center;
+            padding: 28px 15px;
+            font-size: 13px;
+        }
+
+        @media (max-width: 650px) {
+            nav {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            nav a {
+                margin: 0 8px;
+            }
+
+            .hero {
+                padding: 60px 7%;
+            }
+
+            .hero h1 {
+                font-size: 34px;
+            }
+
+            .assessment {
+                padding: 24px;
+            }
+        }
+    </style>
 </head>
+
 <body>
-    <h1>William Wilhite</h1>
-    <h2>Computer Science ePortfolio</h2>
 
-    <p>Welcome to my CS499 ePortfolio.</p>
+    <nav>
+        <div class="logo">WILLIAM WILHITE</div>
 
-    <h3>Code Review</h3>
-    <p>
-        View my Code Review here:
-        <a href="https://snhu-my.sharepoint.com/:v:/r/personal/william_wilhite_snhu_edu/Documents/Code%20review/CS-499%20code%20review.mp4?d=wb270dda95e15404ea217589748094753&csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=4PjPmv" target="_blank">
-            Code Review Video
-        </a>
-    </p>
-        
-    <h3>Artifacts</h3>
-    <ul>
-        <li><a href="inventory.html">Inventory Tracker Application</a></li>
-        <li><a href="abcu.html">ABCU Course Planner (CS-300)</a></li>
-        <li><a href="Grazioso.html">Grazioso Salvare Dashboard (CS-340)</a></li>
-    </ul>
+        <div>
+            <a href="#assessment">About</a>
+            <a href="#artifacts">Artifacts</a>
+            <a href="#code-review">Code Review</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <div class="eyebrow">Southern New Hampshire University | CS-499</div>
+
+            <h1>Computer Science<br>ePortfolio</h1>
+
+            <p>
+                A showcase of my academic growth, technical abilities,
+                software development experience, and continued development
+                as a computer science professional.
+            </p>
+
+            <a href="#artifacts" class="hero-button">Explore My Projects</a>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section id="assessment" class="assessment">
+            <h2>Professional Self-Assessment</h2>
+
+            <p>
+                This section will introduce my professional background,
+                technical strengths, educational experience, and career goals.
+                It will also explain how my computer science coursework and
+                capstone experiences have prepared me for a career in the field.
+            </p>
+
+            <div class="placeholder" style="margin-top: 20px;">
+                <strong>Professional Self-Assessment Placeholder</strong>
+                <p>
+                    Final self-assessment will be added here for the
+                    completed CS-499 ePortfolio.
+                </p>
+            </div>
+        </section>
+
+        <section id="artifacts">
+            <div class="section-heading">
+                <h2>Capstone Artifacts</h2>
+                <p>
+                    Three enhanced projects demonstrating my skills across
+                    software design, algorithms and data structures, and databases.
+                </p>
+            </div>
+
+            <div class="projects">
+
+                <div class="project-card">
+                    <div class="course-label">CS-360 | Software Design</div>
+
+                    <h3>Inventory Tracker Application</h3>
+
+                    <p>
+                        An Android application demonstrating object-oriented
+                        programming, database management, input validation,
+                        and mobile application development.
+                    </p>
+
+                    <a href="inventory.html">View Artifact &amp; Narrative →</a>
+                </div>
+
+                <div class="project-card">
+                    <div class="course-label">CS-300 | Algorithms</div>
+
+                    <h3>ABCU Course Planner</h3>
+
+                    <p>
+                        A C++ application demonstrating data structures,
+                        algorithmic problem-solving, course organization,
+                        and prerequisite validation.
+                    </p>
+
+                    <a href="abcu.html">View Artifact &amp; Narrative →</a>
+                </div>
+
+                <div class="project-card">
+                    <div class="course-label">CS-340 | Databases</div>
+
+                    <h3>Grazioso Salvare Dashboard</h3>
+
+                    <p>
+                        A Python and MongoDB application demonstrating
+                        database integration, data filtering, and
+                        interactive data visualization.
+                    </p>
+
+                    <a href="Grazioso.html">View Artifact &amp; Narrative →</a>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="code-review" class="code-review">
+            <h2>Capstone Code Review</h2>
+
+            <p>
+                The code review presentation examines my original projects,
+                identifies opportunities for improvement, and explains the
+                enhancements planned for my CS-499 capstone.
+            </p>
+
+            <a href="https://snhu-my.sharepoint.com/:v:/r/personal/william_wilhite_snhu_edu/Documents/Code%20review/CS-499%20code%20review.mp4?d=wb270dda95e15404ea217589748094753&amp;csf=1&amp;web=1&amp;nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&amp;e=4PjPmv" target="_blank" rel="noopener noreferrer">
+                Watch Code Review Video →
+            </a>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>William Wilhite | Computer Science Capstone | CS-499</p>
+        <p>Southern New Hampshire University</p>
+    </footer>
+
 </body>
 </html>
