@@ -1,119 +1,373 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>ABCU Course Planner</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABCU Course Planner | CS-499 ePortfolio</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.7;
+            margin: 0;
+            background-color: #f3f6fa;
+            color: #263445;
+        }
+
+        header {
+            background-color: #102a43;
+            color: white;
+            padding: 35px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin-bottom: 8px;
+        }
+
+        nav {
+            background-color: #243b53;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 12px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            background-color: white;
+            padding: 25px;
+            margin-bottom: 22px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+        }
+
+        h2, h3 {
+            color: #102a43;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th, td {
+            border: 1px solid #d9e2ec;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #eaf1f8;
+        }
+
+        a {
+            color: #1769aa;
+        }
+
+        footer {
+            background-color: #102a43;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 35px;
+        }
+
+        @media (max-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 5px;
+            }
+
+            section {
+                padding: 18px;
+            }
+
+            table {
+                font-size: 14px;
+            }
+        }
+    </style>
 </head>
 
 <body>
 
-<h1>ABCU Course Planner</h1>
+<header>
+    <h1>ABCU Course Planner</h1>
+    <p>CS-300: Data Structures and Algorithms Analysis and Design</p>
+    <p>CS-499 Computer Science ePortfolio</p>
+</header>
 
-<h2>Algorithms and Data Structures</h2>
+<nav>
+    <a href="index.html">Home</a>
+    <a href="inventory.html">Inventory Tracker</a>
+    <a href="Grazioso.html">Grazioso Salvare</a>
+</nav>
 
-<h3>Artifact Description</h3>
+<main>
 
-<p>
-The ABCU Course Planner was originally developed in CS-300:
-Data Structures and Algorithms Analysis and Design. The
-application loads course information from a CSV file,
-stores course records in a hash table, validates
-prerequisite relationships, and allows users to search
-for and display course information. The artifact was
-selected for this category because it demonstrates
-the use of data structures, searching algorithms,
-data validation, and problem-solving techniques.
-</p>
+    <section>
+        <h2>Artifact Description</h2>
 
-<h3>Justification for Inclusion</h3>
+        <p>
+            The ABCU Course Planner was originally developed in
+            CS-300: Data Structures and Algorithms Analysis and Design.
+            The application loads course information from a CSV file,
+            stores course records in a hash table, validates prerequisite
+            relationships, and allows users to search for and display
+            course information.
+        </p>
 
-<p>
-This artifact was selected because it provides a strong
-demonstration of algorithmic thinking and data structure
-implementation. The project uses a custom hash table
-with chaining to organize course records efficiently
-and supports searching and prerequisite validation.
-The artifact showcases skills related to algorithm
-analysis, efficiency considerations, and software design.
-</p>
+        <p>
+            For the CS-499 capstone, I enhanced the application by
+            implementing a Binary Search Tree (BST) alongside the
+            original hash table. I also improved data validation,
+            file-loading checks, prerequisite handling, and testing.
+            These changes allowed me to compare different data
+            structures and evaluate their performance.
+        </p>
+    </section>
 
-<h3>Code Review Findings</h3>
+    <section>
+        <h2>Justification for Inclusion</h2>
 
-<p>
-The code review identified strengths in the use of hash
-tables, modular function design, and prerequisite
-validation. During testing, a file-loading issue was
-identified where the application reported successful
-data loading even when an input file could not be opened.
-Additional opportunities for improvement included runtime
-analysis, stronger prerequisite validation, and the
-implementation of a Binary Search Tree for comparison
-against the existing hash table.
-</p>
+        <p>
+            This artifact demonstrates my ability to apply data
+            structures and algorithms to solve practical computing
+            problems. The original application uses a custom hash
+            table with chaining to organize course records and
+            support efficient searching.
+        </p>
 
-<h3>Enhancement Description</h3>
+        <p>
+            The enhanced version expands on that foundation by
+            introducing a Binary Search Tree and comparing its
+            search performance with the hash table. This work
+            demonstrates algorithmic thinking, data structure
+            selection, software testing, and the ability to evaluate
+            trade-offs when designing computing solutions.
+        </p>
+    </section>
 
-<p>
-The planned enhancement focuses on implementing a Binary
-Search Tree (BST) alongside the existing hash table,
-adding runtime performance analysis, improving prerequisite
-validation, and correcting file-loading validation issues.
-These enhancements increase the complexity of the project
-and provide opportunities to compare the performance and
-trade-offs of multiple data structures.
-</p>
+    <section>
+        <h2>Code Review Findings</h2>
 
-<h3>Reflection</h3>
+        <p>
+            The original code review identified strengths in the
+            hash table implementation, modular function design,
+            and prerequisite validation. It also revealed an issue
+            in the file-loading process: the application could
+            report that data had loaded successfully even when
+            the input file could not be opened.
+        </p>
 
-<p>
-Enhancing this artifact strengthened my understanding of
-algorithm analysis, data structure selection, and software
-testing. One challenge encountered during the review
-process was identifying and diagnosing a logic flaw in the
-file-loading routine. Through testing, I discovered that
-the application could report successful data loading even
-when a file could not be opened. This experience reinforced
-the importance of validation, testing, and defensive
-programming. The enhancement process also highlighted the
-trade-offs between different data structure approaches and
-their impact on program efficiency and maintainability.
-</p>
+        <p>
+            The review also identified opportunities to improve
+            prerequisite validation, handle duplicate course
+            records, and compare the existing hash table with
+            another data structure. These findings guided the
+            enhancements completed for the capstone.
+        </p>
+    </section>
 
-<h3>Skills Demonstrated</h3>
+    <section>
+        <h2>Enhancements Implemented</h2>
 
-<ul>
-<li>Hash Table Design and Implementation</li>
-<li>Binary Search Tree Design</li>
-<li>Algorithm Analysis</li>
-<li>Runtime Evaluation</li>
-<li>Performance Optimization</li>
-<li>Data Validation</li>
-<li>Problem Solving and Debugging</li>
-<li>Defensive Programming</li>
-</ul>
+        <p>
+            I implemented several improvements to increase the
+            reliability and functionality of the ABCU Course Planner:
+        </p>
 
-<h3>Course Outcomes Supported</h3>
+        <ul>
+            <li>
+                Implemented a Binary Search Tree to store and
+                search course records alongside the original hash table.
+            </li>
+            <li>
+                Added search performance comparisons between
+                the hash table and Binary Search Tree.
+            </li>
+            <li>
+                Improved prerequisite validation and reporting
+                for courses with missing prerequisites.
+            </li>
+            <li>
+                Added duplicate course-number detection to
+                improve data integrity.
+            </li>
+            <li>
+                Corrected file-loading validation so the program
+                does not report a successful load when the input
+                file cannot be opened.
+            </li>
+            <li>
+                Improved case-insensitive handling of course
+                numbers and CSV filenames.
+            </li>
+            <li>
+                Tested the application with valid data, missing
+                files, duplicate records, and invalid prerequisite
+                relationships.
+            </li>
+        </ul>
+    </section>
 
-<p>
-This artifact supports Outcomes 3, 4, and 5 through the
-design and evaluation of computing solutions, the use of
-appropriate computing tools and techniques, and the
-application of validation and reliability practices to
-improve software quality.
-</p>
+    <section>
+        <h2>Runtime Performance Analysis</h2>
 
-<h3>Artifact Files</h3>
+        <p>
+            I used repeated course searches to compare the
+            performance of the hash table and Binary Search
+            Tree. The measurements below represent sample
+            results from testing 10 million searches for each
+            course. Results are measured in nanoseconds per
+            search and may vary depending on the system and
+            execution conditions.
+        </p>
 
-<ul>
-<li>
-<a href="./artifacts/abcu-course-planner/ABCUCoursePlanner.zip">
-Download ABCU Course Planner Source Code
-</a>
-</li>
-</ul>
+        <table>
+            <thead>
+                <tr>
+                    <th>Course</th>
+                    <th>Hash Table</th>
+                    <th>Binary Search Tree</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>MATH201</td>
+                    <td>157.079 ns</td>
+                    <td>38.022 ns</td>
+                </tr>
+                <tr>
+                    <td>CSCI100</td>
+                    <td>221.311 ns</td>
+                    <td>269.233 ns</td>
+                </tr>
+                <tr>
+                    <td>CSCI400</td>
+                    <td>223.724 ns</td>
+                    <td>272.034 ns</td>
+                </tr>
+            </tbody>
+        </table>
 
-<p>
-<a href="index.html">Return to Home</a>
-</p>
+        <p>
+            The results showed that the BST performed faster
+            for the MATH201 lookup in this test, while the hash
+            table performed faster for CSCI100 and CSCI400.
+            This demonstrated that actual performance can vary
+            depending on the data structure and search target.
+            It reinforced the importance of measuring performance
+            rather than assuming one approach will always be faster.
+        </p>
+    </section>
+
+    <section>
+        <h2>Reflection</h2>
+
+        <p>
+            Enhancing this artifact strengthened my understanding
+            of algorithm analysis, data structure selection, and
+            software testing. One challenge encountered during
+            the process was identifying and correcting the
+            file-loading logic that could report success even
+            when a file could not be opened. Testing different
+            input conditions helped me identify and correct
+            this behavior.
+        </p>
+
+        <p>
+            Implementing the Binary Search Tree also gave me
+            practical experience comparing different approaches
+            to storing and retrieving information. The performance
+            tests showed that results can vary depending on the
+            search being performed. This helped me better
+            understand the trade-offs involved in choosing
+            data structures.
+        </p>
+
+        <p>
+            Overall, this enhancement process improved my
+            ability to evaluate existing code, identify areas
+            for improvement, implement new functionality,
+            and verify that changes work as intended.
+        </p>
+    </section>
+
+    <section>
+        <h2>Skills Demonstrated</h2>
+
+        <ul>
+            <li>Hash Table Design and Implementation</li>
+            <li>Binary Search Tree Design and Implementation</li>
+            <li>Algorithm Analysis and Data Structure Comparison</li>
+            <li>Runtime Performance Evaluation</li>
+            <li>CSV File Processing</li>
+            <li>Prerequisite and Data Validation</li>
+            <li>Debugging and Software Testing</li>
+            <li>Defensive Programming and Data Integrity</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Course Outcomes Supported</h2>
+
+        <p>
+            This artifact primarily supports Outcomes 3 and 4.
+            Outcome 3 is demonstrated through the implementation
+            and comparison of algorithms and data structures,
+            including the evaluation of their performance and
+            trade-offs. Outcome 4 is demonstrated through the
+            use of C++, development tools, testing techniques,
+            and data structures to improve an existing software
+            application.
+        </p>
+    </section>
+
+    <section>
+        <h2>Artifact Files</h2>
+
+        <p>
+            The enhanced ABCU Course Planner source code and
+            project files are available below.
+        </p>
+
+        <ul>
+            <li>
+                <a href="./artifacts/abcu-course-planner/ABCUCoursePlanner.zip">
+                    Download Enhanced ABCU Course Planner Source Code (ZIP)
+                </a>
+            </li>
+        </ul>
+    </section>
+
+    <section>
+        <p>
+            <a href="index.html">Return to ePortfolio Home</a>
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    <p>CS-499 Computer Science ePortfolio</p>
+</footer>
 
 </body>
 </html>
