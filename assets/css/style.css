@@ -1,0 +1,148 @@
+
+/* General page styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #E5FFE9;
+    color: #263445;
+    line-height: 1.7;
+}
+
+/* Navigation */
+.site-nav {
+    background-color: #087F3C;
+    padding: 16px 12px;
+    text-align: center;
+}
+
+.site-nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    margin: 5px 12px;
+    font-weight: bold;
+    transition: color 0.2s ease;
+}
+
+.site-nav a:hover {
+    color: #76FF03;
+}
+
+/* Page heading */
+.page-header {
+    background: linear-gradient(135deg, #087F3C, #00E676);
+    color: white;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.page-header h1 {
+    margin: 10px 0;
+    font-size: 2.5rem;
+}
+
+.eyebrow {
+    color: #C8FFB0;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+/* Main content */
+.container {
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 0 22px;
+}
+
+section {
+    background-color: #FAFBF8;
+    padding: 28px;
+    margin-bottom: 28px;
+    border-left: 6px solid #00C853;
+    border-radius: 8px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+h2 {
+    color: #087F3C;
+    margin-top: 0;
+}
+
+h3 {
+    color: #087F3C;
+}
+
+a {
+    color: #087F3C;
+}
+
+a:hover {
+    color: #00C853;
+}
+
+/* Lists and tables */
+li {
+    margin-bottom: 8px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+th {
+    background-color: #087F3C;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+td {
+    padding: 12px;
+    border: 1px solid #B5E8C1;
+}
+
+tr:nth-child(even) {
+    background-color: #E5FFE9;
+}
+
+/* Footer */
+.site-footer {
+    background-color: #087F3C;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 50px;
+}
+
+.site-footer p {
+    margin: 5px;
+}
+
+/* Mobile layout */
+@media (max-width: 650px) {
+    .page-header h1 {
+        font-size: 1.9rem;
+    }
+
+    .site-nav a {
+        margin: 6px;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+    }
+}
