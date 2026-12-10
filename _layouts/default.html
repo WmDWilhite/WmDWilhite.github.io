@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ page.title }} | {{ site.title }}</title>
+    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+
+<body>
+    <nav class="site-nav">
+        <a href="{{ '/' | relative_url }}">Home</a>
+        <a href="{{ '/#assessment' | relative_url }}">Self-Assessment</a>
+        <a href="{{ '/inventory/' | relative_url }}">Inventory Tracker</a>
+        <a href="{{ '/abcu/' | relative_url }}">ABCU Course Planner</a>
+        <a href="{{ '/grazioso/' | relative_url }}">Grazioso Salvare</a>
+        <a href="{{ '/#code-review' | relative_url }}">Code Review</a>
+    </nav>
+
+    <header class="page-header">
+        <p class="eyebrow">SNHU CS-499 Computer Science Capstone</p>
+        <h1>{{ page.title | default: site.title }}</h1>
+    </header>
+
+    <main class="container">
+        {{ content }}
+    </main>
+
+    <footer class="site-footer">
+        <p>Computer Science ePortfolio | SNHU CS-499</p>
+        <p>William Wilhite</p>
+    </footer>
+</body>
+</html>

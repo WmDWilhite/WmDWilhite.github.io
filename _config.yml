@@ -1,0 +1,14 @@
+
+title: "Computer Science ePortfolio"
+description: "SNHU CS-499 Computer Science Capstone Portfolio"
+author: "William Wilhite"
+
+theme: minima
+
+markdown: kramdown
+highlighter: rouge
+
+plugins:
+  - jekyll-feed
+
+show_excerpts: false
