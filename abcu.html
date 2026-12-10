@@ -7,41 +7,80 @@
     <title>ABCU Course Planner | CS-499 ePortfolio</title>
 
     <style>
-        body {
-            font-family: Arial, sans-serif;
-            line-height: 1.7;
+        * {
             margin: 0;
-            background-color: #f3f6fa;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.7;
+            background-color: #E5FFE9;
             color: #263445;
         }
 
-        header {
-            background-color: #102a43;
-            color: white;
-            padding: 35px 20px;
-            text-align: center;
-        }
-
-        header h1 {
-            margin-bottom: 8px;
-        }
-
+        /* Navigation */
         nav {
-            background-color: #243b53;
-            padding: 12px;
-            text-align: center;
+            background-color: #087F3C;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        nav .logo {
+            color: white;
+            font-size: 18px;
+            font-weight: bold;
+            letter-spacing: 1px;
         }
 
         nav a {
             color: white;
             text-decoration: none;
-            margin: 0 12px;
+            margin-left: 20px;
+            font-size: 14px;
         }
 
         nav a:hover {
-            text-decoration: underline;
+            color: #76FF03;
         }
 
+        /* Hero section */
+        .hero {
+            background: linear-gradient(135deg, #087F3C, #00E676);
+            color: white;
+            padding: 65px 8%;
+            text-align: center;
+        }
+
+        .hero-content {
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .eyebrow {
+            color: #C8FFB0;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        .hero h1 {
+            font-size: 38px;
+            margin: 12px 0;
+        }
+
+        .hero p {
+            color: white;
+            margin-bottom: 8px;
+        }
+
+        /* Main content */
         main {
             max-width: 1000px;
             margin: 30px auto;
@@ -49,57 +88,109 @@
         }
 
         section {
-            background-color: white;
-            padding: 25px;
-            margin-bottom: 22px;
-            border-radius: 8px;
-            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+            background-color: #FAFBF8;
+            padding: 30px;
+            margin-bottom: 25px;
+            border-radius: 9px;
+            border-left: 4px solid #00C853;
+            box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
         }
 
         h2, h3 {
-            color: #102a43;
+            color: #087F3C;
         }
 
+        h2 {
+            margin-bottom: 15px;
+            font-size: 23px;
+        }
+
+        h3 {
+            margin: 18px 0 8px;
+        }
+
+        p {
+            margin-bottom: 12px;
+        }
+
+        ul {
+            padding-left: 25px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        /* Runtime performance table */
         table {
             width: 100%;
             border-collapse: collapse;
-            margin-top: 15px;
+            margin-top: 18px;
+            margin-bottom: 18px;
         }
 
         th, td {
-            border: 1px solid #d9e2ec;
+            border: 1px solid #B5E8C1;
             padding: 12px;
             text-align: left;
         }
 
         th {
-            background-color: #eaf1f8;
+            background-color: #087F3C;
+            color: white;
         }
 
-        a {
-            color: #1769aa;
+        tr:nth-child(even) {
+            background-color: #E5FFE9;
         }
 
+        /* Artifact links */
+        section a {
+            color: #087F3C;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        section a:hover {
+            color: #00C853;
+            text-decoration: underline;
+        }
+
+        /* Footer */
         footer {
-            background-color: #102a43;
+            background-color: #087F3C;
             color: white;
             text-align: center;
-            padding: 20px;
+            padding: 25px;
             margin-top: 35px;
+            font-size: 13px;
         }
 
-        @media (max-width: 600px) {
+        @media (max-width: 650px) {
+            nav {
+                flex-direction: column;
+                text-align: center;
+            }
+
             nav a {
                 display: inline-block;
-                margin: 5px;
+                margin: 5px 8px;
+            }
+
+            .hero h1 {
+                font-size: 30px;
             }
 
             section {
-                padding: 18px;
+                padding: 22px;
             }
 
             table {
-                font-size: 14px;
+                font-size: 13px;
+            }
+
+            th, td {
+                padding: 8px;
             }
         }
     </style>
@@ -107,17 +198,25 @@
 
 <body>
 
-<header>
-    <h1>ABCU Course Planner</h1>
-    <p>CS-300: Data Structures and Algorithms Analysis and Design</p>
-    <p>CS-499 Computer Science ePortfolio</p>
-</header>
-
 <nav>
-    <a href="index.html">Home</a>
-    <a href="inventory.html">Inventory Tracker</a>
-    <a href="Grazioso.html">Grazioso Salvare</a>
+    <div class="logo">WILLIAM WILHITE</div>
+
+    <div>
+        <a href="index.html">Home</a>
+        <a href="index.html#artifacts">Artifacts</a>
+        <a href="inventory.html">Inventory Tracker</a>
+        <a href="Grazioso.html">Grazioso Salvare</a>
+    </div>
 </nav>
+
+<header class="hero">
+    <div class="hero-content">
+        <div class="eyebrow">CS-300 | Algorithms and Data Structures</div>
+        <h1>ABCU Course Planner</h1>
+        <p>CS-300: Data Structures and Algorithms Analysis and Design</p>
+        <p>CS-499 Computer Science ePortfolio</p>
+    </div>
+</header>
 
 <main>
 
@@ -340,47 +439,53 @@
         </p>
     </section>
 
-    
-<section>
-    <h2>Artifact Files</h2>
+    <section>
+        <h2>Artifact Files</h2>
+
+        <p>
+            The enhanced ABCU Course Planner source code,
+            course data, and project documentation are
+            available below for review.
+        </p>
+
+        <ul>
+            <li>
+                <a href="https://github.com/WmDWilhite/WmDWilhite.github.io/blob/main/artifacts/abcu-course-planner/ProjectTwo.cpp">
+                    View C++ Source Code (ProjectTwo.cpp)
+                </a>
+            </li>
+
+            <li>
+                <a href="https://github.com/WmDWilhite/WmDWilhite.github.io/blob/main/artifacts/abcu-course-planner/courses.csv">
+                    View Course Data (courses.csv)
+                </a>
+            </li>
+
+            <li>
+                <a href="https://github.com/WmDWilhite/WmDWilhite.github.io/blob/main/artifacts/abcu-course-planner/README.md">
+                    View Project Documentation (README)
+                </a>
+            </li>
+
+            <li>
+                <a href="./artifacts/abcu-course-planner/ABCUCoursePlanner.zip">
+                    Download Enhanced ABCU Course Planner (ZIP)
+                </a>
+            </li>
+        </ul>
+    </section>
 
     <p>
-        The enhanced ABCU Course Planner source code,
-        course data, and project documentation are
-        available below for review.
+        <a href="index.html" style="color: #087F3C; font-weight: bold; text-decoration: none;">
+            ← Return to ePortfolio Home
+        </a>
     </p>
-
-    <ul>
-        <li>
-            <a href="https://github.com/WmDWilhite/WmDWilhite.github.io/blob/main/artifacts/abcu-course-planner/ProjectTwo.cpp">
-                View C++ Source Code (ProjectTwo.cpp)
-            </a>
-        </li>
-
-        <li>
-            <a href="https://github.com/WmDWilhite/WmDWilhite.github.io/blob/main/artifacts/abcu-course-planner/courses.csv">
-                View Course Data (courses.csv)
-            </a>
-        </li>
-
-        <li>
-            <a href="https://github.com/WmDWilhite/WmDWilhite.github.io/blob/main/artifacts/abcu-course-planner/README.md">
-                View Project Documentation (README)
-            </a>
-        </li>
-
-        <li>
-            <a href="./artifacts/abcu-course-planner/ABCUCoursePlanner.zip">
-                Download Enhanced ABCU Course Planner (ZIP)
-            </a>
-        </li>
-    </ul>
-</section>
 
 </main>
 
 <footer>
-    <p>CS-499 Computer Science ePortfolio</p>
+    <p>William Wilhite | Computer Science Capstone | CS-499</p>
+    <p>Southern New Hampshire University</p>
 </footer>
 
 </body>
