@@ -81,7 +81,7 @@ The enhanced Grazioso Salvare project includes the dashboard, CRUD module, datas
 - [View Dataset](https://github.com/WmDWilhite/WmDWilhite.github.io/blob/main/artifacts/Grazioso%20Salvare/aac_shelter_outcomes.csv)
 - [View Dashboard Notebook](https://github.com/WmDWilhite/WmDWilhite.github.io/blob/main/artifacts/Grazioso%20Salvare/ProjectTwoDashboard.ipynb)
 - [View Alternate CRUD Module](https://github.com/WmDWilhite/WmDWilhite.github.io/blob/main/artifacts/Grazioso%20Salvare/CRUD_Python_Module.py)
-- [Download Grazioso Salvare Project (ZIP)](https://github.com/WmDWilhite/WmDWilhite.github.io/blob/main/artifacts/Grazioso%20Salvare/Grazioso%20Project-GitHub.zip)
+- [Download Grazioso Salvare Project (ZIP)](https://raw.githubusercontent.com/WmDWilhite/WmDWilhite.github.io/main/artifacts/Grazioso%20Salvare/Grazioso%20Project-GitHub.zip)
 
 ---
 
