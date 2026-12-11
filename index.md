@@ -7,7 +7,7 @@ title: Professional Self-Assessment
 
 # Professional Self-Assessment
 
-Completing the Computer Science program at Southern New Hampshire University and developing this ePortfolio have allowed me to demonstrate significant technical and professional growth. Throughout the program, I have gained experience in software development, database management, algorithms and data structures, cybersecurity, software engineering, and system design. These experiences have helped me develop the technical knowledge and problem-solving abilities needed to pursue a career in software development. More importantly, I have learned that successful software development requires more than writing code. It involves collaboration, communication, critical thinking, security awareness, and the ability to evaluate solutions based on the needs of users and organizations. Developing this ePortfolio has given me an opportunity to reflect on these skills, recognize my strengths, and identify the professional direction I want to pursue.
+My coursework in the Computer Science program at SNHU has taught me many valuable technical skills and guided me to grow professionally. Through the development of this ePortfolio I have learned how to display those skills in a clear and efficient manner. This program at Southern New Hampshire University has given me experience in software development, database management, algorithms and data structures, cybersecurity, software engineering, and system design. With these experiences I have developed the problem-solving skills and technical proficiency necessary to pursue a career in software development. These courses have also shown me that software development requires more than writing code. Collaboration, communication, critical thinking, security awareness, and the ability to evaluate solutions based on the needs of users and organizations are a necessity.
 
 ## Collaborating in a Team Environment
 
@@ -51,7 +51,7 @@ Developing this ePortfolio has helped me recognize how much my technical abiliti
 
 Three enhanced projects demonstrating my skills across software design, algorithms and data structures, and databases.
 
-### Inventory Tracker Application
+### Enhancement One: Inventory Tracker Application
 
 CS-360 | Software Design and Engineering
 
@@ -59,7 +59,7 @@ An Android application demonstrating object-oriented programming, database manag
 
 [View Inventory Tracker Artifact and Narrative]({{ '/inventory/' | relative_url }})
 
-### ABCU Course Planner**
+### Enhancement Two: ABCU Course Planner**
 
 CS-300 | Algorithms and Data Structures
 
@@ -67,7 +67,7 @@ A C++ application demonstrating data structures, algorithmic problem-solving, co
 
 [View ABCU Course Planner Artifact and Narrative]({{ '/abcu/' | relative_url }})
 
-### Grazioso Salvare Dashboard
+### Enhancement Three: Grazioso Salvare Dashboard
 
 CS-340 | Databases
 
