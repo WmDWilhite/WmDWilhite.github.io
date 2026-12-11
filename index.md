@@ -5,6 +5,8 @@ title: Professional Self-Assessment
 
 <a id="assessment"></a>
 
+<section markdown="1">
+  
 # Professional Self-Assessment
 
 My coursework in the Computer Science program at SNHU has taught me many valuable technical skills and guided me to grow professionally. Through the development of this ePortfolio I have learned how to display those skills in a clear and efficient manner. This program at Southern New Hampshire University has given me experience in software development, database management, algorithms and data structures, cybersecurity, software engineering, and system design. With these experiences I have developed the problem-solving skills and technical proficiency necessary to pursue a career in software development. These courses have also shown me that software development requires more than writing code. Collaboration, communication, critical thinking, security awareness, and the ability to evaluate solutions based on the needs of users and organizations are a necessity.
@@ -43,10 +45,13 @@ Together, these projects demonstrate my ability to work with different programmi
 
 Developing this ePortfolio has helped me recognize how much my technical abilities and professional approach have grown throughout the Computer Science program. I have learned to approach software development with greater attention to design, performance, security, and communication. I plan to continue building on these skills as I pursue opportunities in software development and technology. The knowledge and experience represented in this portfolio have provided a foundation for continued learning and for contributing to real-world computing projects.
 
+</section>
 ---
 
 <a id="artifacts"></a>
 
+<section markdown="1">
+  
 ## Capstone Artifacts
 
 Three enhanced projects demonstrating my skills across software design, algorithms and data structures, and databases.
@@ -75,9 +80,12 @@ A Python and MongoDB application demonstrating database integration, data filter
 
 [View Grazioso Salvare Artifact and Narrative]({{ '/grazioso/' | relative_url }})
 
+</section>
 ---
 
 <a id="code-review"></a>
+
+<section markdown="1">
 
 ## Capstone Code Review
 
@@ -85,3 +93,4 @@ The code review presentation examines my original projects, identifies opportuni
 
 [Watch Code Review Video](https://snhu-my.sharepoint.com/:v:/r/personal/william_wilhite_snhu_edu/Documents/Code%20review/CS-499%20code%20review.mp4?d=wb270dda95e15404ea217589748094753&csf=1&web=1)
 
+</section>
