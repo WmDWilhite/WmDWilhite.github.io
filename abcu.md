@@ -42,6 +42,8 @@ Other areas for improvement included handling invalid input files, identifying d
 
 </section>
 
+<section markdown="1">
+
 ## Enhancements Implemented
 
 The following enhancements were completed:
@@ -56,6 +58,8 @@ The following enhancements were completed:
 - Tested valid course data, invalid files, duplicate records, missing prerequisites, and search functionality.
 
 These changes improved the application's data validation, error handling, and ability to compare different data structures.
+
+</section>
 
 <section markdown="1">
   
