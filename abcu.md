@@ -4,15 +4,23 @@ title: ABCU Course Planner
 permalink: /abcu/
 ---
 
+<section markdown="1">
+  
 ## Artifact Description
 
 The ABCU Course Planner was originally developed in CS-300, Data Structures and Algorithms Analysis and Design. This C++ application loads course information from a CSV file, organizes course records using a hash table, validates prerequisites, and allows users to search for and display course information.
 
 The original project demonstrates data structures, algorithmic problem-solving, file processing, and the organization of information within a software application.
 
+</section>
+
+<section markdown="1">
+
 ## Original Artifact
 
 The original application used a hash table with chaining to store course records. It supported loading course information from a CSV file, searching for individual courses, validating prerequisites, and displaying course information in an organized format.
+
+</section>
 
 ## Justification for Inclusion
 
