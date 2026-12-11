@@ -53,15 +53,15 @@ Three enhanced projects demonstrating my skills across software design, algorith
 
 ### Inventory Tracker Application
 
-**CS-360 | Software Design and Engineering**
+CS-360 | Software Design and Engineering
 
 An Android application demonstrating object-oriented programming, database management, input validation, and mobile application development.
 
 [View Inventory Tracker Artifact and Narrative]({{ '/inventory/' | relative_url }})
 
-### ABCU Course Planner
+### ABCU Course Planner**
 
-**CS-300 | Algorithms and Data Structures**
+CS-300 | Algorithms and Data Structures
 
 A C++ application demonstrating data structures, algorithmic problem-solving, course organization, and prerequisite validation.
 
@@ -69,7 +69,7 @@ A C++ application demonstrating data structures, algorithmic problem-solving, co
 
 ### Grazioso Salvare Dashboard
 
-**CS-340 | Databases**
+CS-340 | Databases
 
 A Python and MongoDB application demonstrating database integration, data filtering, and interactive data visualization.
 
