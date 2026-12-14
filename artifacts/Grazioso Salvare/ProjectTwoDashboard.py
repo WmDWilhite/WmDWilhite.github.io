@@ -19,19 +19,18 @@ import pandas as pd
 import matplotlib.pyplot as plt
 
 
-#### FIX ME #####
-# change animal_shelter and AnimalShelter to match your CRUD Python module file name and class name
+# Import the AnimalShelter class to access MongoDB CRUD operations.
 from animal_shelter import AnimalShelter
 
 ###########################
 # Data Manipulation / Model
 ###########################
-# FIX ME update with your username and password and CRUD Python module name
 
 #username = "aacuser"
 #password = "Groovy"
 
-# Connect to database via CRUD Module
+# Initialize the AnimalShelter CRUD module to retrieve animal records
+# from the MongoDB database.
 db = AnimalShelter()
 
 # class read method must support return of list object and accept projection json input
@@ -43,6 +42,9 @@ df = pd.DataFrame.from_records(db.read({}))
 # it in the dataframe here. The df.drop command allows us to drop the column. If we do not set
 # inplace=True - it will reeturn a new dataframe that does not contain the dropped column(s)
 df.drop(columns=['_id'],inplace=True)
+# Build MongoDB queries based on the selected rescue training category.
+# Each filter identifies dogs using breed, sex, and age requirements.
+# The reset option returns an empty query to display all records.
 def build_query(filter_type):
     if filter_type == 'water':
         return {
@@ -98,12 +100,10 @@ def build_query(filter_type):
 #########################
 app = Dash(__name__)
 
-#FIX ME Add in Grazioso Salvare’s logo
 #image_filename = 'Grazioso Salvare Logo.png' # replace with your own image
 encoded_image = None
 
-#FIX ME Place the HTML image tag in the line below into the app.layout code according to your design
-#FIX ME Also remember to include a unique identifier such as your name or date
+
 #html.Img(src='data:image/png;base64,{}'.format(encoded_image.decode()))
 
 app.layout = html.Div([
@@ -133,7 +133,8 @@ app.layout = html.Div([
     ]),
 
     html.Hr(),
-
+    # Display animal records in an interactive table.
+    # Allow users to sort, filter, and select individual records.
     dash_table.DataTable(
         id='datatable-id',
         columns=[
@@ -168,7 +169,8 @@ app.layout = html.Div([
 # Interaction Between Components / Controller
 #############################################
 
-# Update DataTable based on rescue filter
+# Update the DataTable when a rescue category is selected.
+# Remove MongoDB ObjectId values before displaying the records.
 @app.callback(
     Output('datatable-id', 'data'),
     [Input('filter-type', 'value')]
@@ -183,7 +185,8 @@ def update_dashboard(filter_type):
     return results
 
 
-# Update second chart based on DataTable
+# Generate a pie chart showing the breed distribution
+# of the currently displayed animal records.
 @app.callback(
     Output('graph-id', "children"),
     [Input('datatable-id', "derived_virtual_data")]
@@ -202,7 +205,7 @@ def update_graphs(viewData):
 
     return [dcc.Graph(figure=fig)]
 
-
+# Highlight selected columns to improve DataTable readability.
 @app.callback(
     Output('datatable-id', 'style_data_conditional'),
     [Input('datatable-id', 'selected_columns')]
@@ -217,7 +220,8 @@ def update_styles(selected_columns):
 
 
 
-# Update map based on selected row
+# Update the map based on the selected animal record.
+# Display the animal's location, name, and breed information.
 @app.callback(
     Output('map-id', "children"),
     [Input('datatable-id', "derived_virtual_data"),
