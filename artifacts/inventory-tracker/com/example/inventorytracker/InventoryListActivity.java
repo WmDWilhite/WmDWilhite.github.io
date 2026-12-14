@@ -46,7 +46,8 @@ public class InventoryListActivity extends AppCompatActivity {
 
         recyclerView.setLayoutManager(new LinearLayoutManager(this));
 
-        // Configure inventory filter options
+        // Configure stock status filters to display all items,
+        // items currently in stock, or items that are out of stock.
         String[] filterOptions = {
                 "All Items",
                 "In Stock",
@@ -77,7 +78,7 @@ public class InventoryListActivity extends AppCompatActivity {
             startActivity(intent);
         });
 
-        //reports button
+        // Open the inventory report screen to display inventory summaries.
         Button reportButton = findViewById(R.id.buttonInventoryReport);
 
         reportButton.setOnClickListener(v -> {
@@ -102,7 +103,8 @@ public class InventoryListActivity extends AppCompatActivity {
             finish();
         });
 
-        // Listen for search input changes
+        // Monitor changes to the search field and automatically
+        // refresh the inventory list as the user types
         searchInput.addTextChangedListener(new TextWatcher() {
 
             @Override
@@ -122,7 +124,8 @@ public class InventoryListActivity extends AppCompatActivity {
             }
         });
 
-        // Listen for filter selection changes
+        // Apply the selected stock filter whenever the user
+        // changes the inventory status selection.
         filterSpinner.setOnItemSelectedListener(
                 new android.widget.AdapterView.OnItemSelectedListener() {
 
@@ -161,7 +164,8 @@ public class InventoryListActivity extends AppCompatActivity {
         updateLowStockAlert();
     }
 
-    // Load Low Stock Items alert
+    // Retrieve low-stock inventory records from the database.
+    // Display an alert listing item names and remaining quantities.
 
     private void updateLowStockAlert() {
 
@@ -191,7 +195,8 @@ public class InventoryListActivity extends AppCompatActivity {
     }
 
 
-    // Apply search and filtering criteria
+    // Apply the search text and selected stock status filter.
+    // Refresh the RecyclerView with matching inventory records.
     private void applyFilters() {
 
         if (db == null || recyclerView == null) {
