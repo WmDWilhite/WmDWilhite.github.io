@@ -8,9 +8,7 @@ permalink: /grazioso/
   
 ## Artifact Description
 
-The Grazioso Salvare Dashboard was originally developed in CS-340, Client/Server Development. This application uses Python, MongoDB, and Dash to provide an interactive dashboard for viewing and filtering animal shelter data.
-
-The project demonstrates database integration, CRUD operations, data management, and data visualization. Users can select different rescue categories and view corresponding animal records and visual information.
+ The Grazioso Salvare Dashboard was developed in CS-340 Client/Server Development. The application is designed to help Grazioso Salvare identify dogs that qualify for different types of rescue missions. The program uses a MongoDB database to store records and utilizes a Python-based dashboard to display information through an interactive table, pie chart, and geographical map. I revisited this project and made several enhancements to its portability, database connectivity, and functionality. 
 
 </section>
 
@@ -26,9 +24,11 @@ The original project was developed in a preconfigured virtual environment and co
 
 ## Justification for Inclusion
 
-I selected this artifact because it demonstrates my ability to work with databases and connect database functionality to a user-facing application.
+I chose the artifact to show my experiences in software development, creating applications, and database management. This project also illustrated that I can present information in a useful and interactive format. The project combines MongoDB, Python, and Dash to create an application that can filter, retrieve, and display animal records on specific rescue requirements. The original app had a good foundation but required a preconfigured development environment. One of the primary enhancements here was the migration of the application to run independently on my local device.  I used MongoDB, established the database connection, and rebuilt the database so that the app could operate in a new environment. 
 
-The project combines Python programming, MongoDB database operations, data filtering, and interactive visualization. Enhancing the project gave me an opportunity to rebuild its development environment, restore its dataset, and improve the reliability of its dashboard functionality.
+I also improved the functionality by updating the animal records to include age information in weeks. This allowed the existing rescue filters to evaluate age requirements. I corrected the map. It had to be changed to reference the appropriate latitude and longitude fields from the database instead of the original column positions. The application was already updated to use the standalone Dash framework and had to correct the dashboard layout.  
+
+The finished application successfully displays animal records through an interactive data table, a pie chart showing breed distribution, and a geographical map showing animal locations. These components demonstrate my ability to develop, modify, troubleshoot, and improve software while maintaining the original purpose of the application. 
 
 </section>
 
@@ -67,13 +67,7 @@ These improvements allowed the dashboard to operate in a local environment witho
   
 ## Reflection
 
-Enhancing the Grazioso Salvare Dashboard required me to work through several challenges involving database configuration, data restoration, Python dependencies, and dashboard functionality.
-
-One of the most significant challenges was rebuilding the development environment after losing access to the original preconfigured environment. I installed and configured MongoDB locally, restored the dataset, and corrected problems with the CSV import process. I also had to troubleshoot dashboard issues involving database connectivity, missing dependencies, and map data handling.
-
-This process strengthened my understanding of how databases, backend application logic, and user interfaces work together. It also reinforced the importance of testing each component after making changes to an application.
-
-Through this project, I improved my skills in Python, MongoDB, CRUD operations, database configuration, data visualization, troubleshooting, and application development.
+The enhancement of this artifact led me to a better understanding of how database-driven applications operate outside of a preconfigured development environment. I found that making the application run locally was the biggest challenge. I had to install different required packages for Python, configure MongoDB, and resolve errors that arose during testing. I also had to adapt the dashboard to work with the updated database structure. The original code was mostly based off column positions that didn't match available data. I also had to address missing file instances and update sections of the dashboard layout. This project helped me improve my skills at troubleshooting Python errors and working with existing software.   
 
 </section>
 
@@ -97,9 +91,7 @@ Through this project, I improved my skills in Python, MongoDB, CRUD operations, 
   
 ## Course Outcomes Supported
 
-**Outcome 2:** Communicated technical information through project documentation and the presentation of dashboard functionality.
-
-**Outcome 4:** Used Python, MongoDB, and development tools to rebuild and improve an existing application.
+I believe I met the progress requirements I planned for this artifact. My planned outcome coverage focused on outcomes 2, 3, 4, and 5. The enhancements illustrated my ability to apply computing tools and techniques to solve practical problems. The migration of the app to a local environment showed that I can configure software dependencies, establish a MongoDB connection, and troubleshoot any connectivity issues. The rebuilding of the database and modification of the dashboard required an understanding of how info is stored, filtered, retrieved, and displayed. I do not have any major changes to my original outcome-coverage plans. Outcome was not addressed working with this artifact. 
 
 </section>
 
