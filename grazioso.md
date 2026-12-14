@@ -91,7 +91,7 @@ The enhancement of this artifact led me to a better understanding of how databas
   
 ## Course Outcomes Supported
 
-I believe I met the progress requirements I planned for this artifact. My planned outcome coverage focused on outcomes 2, 3, 4, and 5. The enhancements illustrated my ability to apply computing tools and techniques to solve practical problems. The migration of the app to a local environment showed that I can configure software dependencies, establish a MongoDB connection, and troubleshoot any connectivity issues. The rebuilding of the database and modification of the dashboard required an understanding of how info is stored, filtered, retrieved, and displayed. I do not have any major changes to my original outcome-coverage plans. Outcome was not addressed working with this artifact. 
+I believe I met the progress requirements I planned for this artifact. My planned outcome coverage focused on outcomes 2, 3, 4, and 5. The enhancements illustrated my ability to apply computing tools and techniques to solve practical problems. The migration of the app to a local environment showed that I can configure software dependencies, establish a MongoDB connection, and troubleshoot any connectivity issues. The rebuilding of the database and modification of the dashboard required an understanding of how info is stored, filtered, retrieved, and displayed. I do not have any major changes to my original outcome-coverage plans. Outcome 1 was not addressed working with this artifact. 
 
 </section>
 
