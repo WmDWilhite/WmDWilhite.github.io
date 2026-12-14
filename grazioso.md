@@ -36,9 +36,7 @@ The finished application successfully displays animal records through an interac
   
 ## Code Review Findings
 
-The original project depended on a preconfigured development environment and database setup. This created a challenge when attempting to work with the application outside its original environment.
-
-The enhancement process focused on making the project operate in a standalone local environment, restoring database connectivity, and resolving issues involving dataset imports and dashboard functionality.
+The original project depended on a preconfigured development environment and database setup. This created a challenge when attempting to work with the application outside its original environment. The enhancement process focused on making the project operate in a standalone local environment, restoring database connectivity, and resolving issues involving dataset imports and dashboard functionality.
 
 </section>
 
