@@ -8,9 +8,7 @@ permalink: /abcu/
   
 ## Artifact Description
 
-The ABCU Course Planner was originally developed in CS-300, Data Structures and Algorithms Analysis and Design. This C++ application loads course information from a CSV file, organizes course records using a hash table, validates prerequisites, and allows users to search for and display course information.
-
-The original project demonstrates data structures, algorithmic problem-solving, file processing, and the organization of information within a software application.
+The planner was originally created as a requirement for CS-300 at SNHU. This is a C++ program that lets a user load course information from a csv file. The courses are organized via a hash table and can be searched or printed. I returned to this project and made several changes and upgrades. 
 
 </section>
 
@@ -26,9 +24,7 @@ The original application used a hash table with chaining to store course records
 
 ## Justification for Inclusion
 
-I selected this artifact because it demonstrates my understanding of data structures and algorithms and how they can be applied to practical software development problems.
-
-The application provided an opportunity to work with hash tables, binary search trees, searching algorithms, file processing, and prerequisite validation. Enhancing the application allowed me to explore different approaches to organizing and retrieving information while considering performance and data integrity.
+I chose this project as it gave me a great chance to demonstrate an understanding of algorithms and data structures. One of the most important program enhancements was the addition of a binary search tree. I implemented the insertion and added performance measurements so that the two functions could be compared. Other improvements were the addition of course detection, course prerequisite validation, and improved csv file loading and error handling. I also had to add memory cleanup for the BST.  
 
 </section>
 
@@ -63,33 +59,9 @@ These changes improved the application's data validation, error handling, and ab
 
 <section markdown="1">
   
-## Runtime Performance Analysis
-
-To evaluate the two data structures, I performed search tests using 10,000,000 searches. The following measurements are from one test run and are expressed in nanoseconds per search.
-
-| Course | Hash Table | Binary Search Tree |
-|---|---:|---:|
-| MATH201 | 157.079 ns | 38.022 ns |
-| CSCI100 | 221.311 ns | 269.233 ns |
-| CSCI400 | 223.724 ns | 272.034 ns |
-
-The results demonstrate that neither data structure was consistently faster for every course tested. The binary search tree performed better for MATH201, while the hash table performed better for CSCI100 and CSCI400.
-
-These results reinforced the importance of evaluating data structures based on actual application requirements rather than assuming one implementation will always provide the best performance. Runtime measurements can also vary between test runs and system conditions.
-
-</section>
-
-<section markdown="1">
-  
 ## Reflection
 
-Enhancing the ABCU Course Planner strengthened my understanding of how data structures affect application behavior and performance. Implementing a binary search tree alongside the original hash table allowed me to compare two approaches to storing and retrieving course information.
-
-One challenge was ensuring that the new data structure worked correctly with the existing course information and search functionality. I also needed to improve input validation so that invalid files, duplicate course records, and missing prerequisites were handled appropriately.
-
-Testing was an important part of this process. I used different course files and search scenarios to verify that the application behaved correctly. Comparing search times also helped me understand that performance depends on the data structure, the data being searched, and the characteristics of the application.
-
-Through this enhancement process, I improved my skills in C++, data structures, algorithm analysis, debugging, file processing, and software testing.
+Working with this artifact wasn't as difficult as I had anticipated. It was interesting to see how a program could be improved with more than new features. It took a moment for me to refresh myself on the original code so that the new functionality wouldn't interfere with what was already established. One of the biggest challenges was implementing the Binary Search Tree and making sure it worked alongside the existing Hash Table. 
 
 </section>
 
@@ -115,6 +87,10 @@ Through this enhancement process, I improved my skills in C++, data structures, 
 **Outcome 3:** Applied algorithmic principles and evaluated the performance trade-offs between hash tables and binary search trees.
 
 **Outcome 4:** Used C++ programming techniques, data structures, and development tools to improve an existing software application.
+
+**Outcome 5:** Provided defensive programming, data integrity, and input validation. 
+
+ Outcomes 1 and 2 were not directly addressed by this enhancement. 
 
 </section>
 
