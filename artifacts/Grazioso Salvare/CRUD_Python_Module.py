@@ -5,7 +5,7 @@ class AnimalShelter(object):
     """ CRUD operations for Animal collection in MongoDB """
 
     def __init__(self, username, password):
-        # Connection Variables
+        # Define the MongoDB server, database, and collection settings.
         HOST = 'localhost'
         PORT = 27017
         DB = 'aac'
@@ -56,12 +56,13 @@ class AnimalShelter(object):
         Update the documents.
         Returns the number of modified documents.
         """
+        # Validate the query and update data before modifying records.
         if not isinstance(query, dict) or not isinstance(new_values, dict):
             return 0
         
         try:
             update_doc = {"$set": new_values}
-            
+            # Allow either a single record or multiple matching records to be updated.
             if many:
                 result = self.collection.update_many(query, update_doc)
             else:
@@ -79,7 +80,8 @@ class AnimalShelter(object):
         """
         if not isinstance(query, dict):
             return 0
-        
+        # Allow deletion of one matching document or multiple documents.
+        # The many parameter defaults to False to limit unintended deletions.
         try:
             if many:
                 result = self.collection.delete_many(query)
