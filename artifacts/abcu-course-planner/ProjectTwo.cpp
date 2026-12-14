@@ -69,14 +69,16 @@ int hashFunction(const string& courseNumber, int tableSize) {
     return sum % tableSize;
 }
 
-// Insert Course into Hash Table
+// Insert a course into the hash table.
+// Use separate chaining to handle hash collisions.
 
 void insertCourse(HashTable& hashTable, const Course& course) {
     int index = hashFunction(course.courseNumber, hashTable.tableSize);
     hashTable.table[index].push_back(course);
 }
 
-//Insert a course into a BST
+// Insert courses into the binary search tree.
+// Organize nodes by course number to support searching.
 
 BSTNode* insertBST(BSTNode* root, const Course& course) {
     
@@ -115,7 +117,8 @@ void deleteBST(BSTNode* root) {
     delete root;
 }
 
-// Load Courses from CSV
+// Load course records from a CSV file.
+// Validate required fields and reject duplicate course numbers.
 
 bool loadCourses(const string& filename, vector<Course>& rawCourses) {
 
@@ -206,7 +209,8 @@ bool loadCourses(const string& filename, vector<Course>& rawCourses) {
 
 
 
-// Validate Prerequisites
+// Validate prerequisite relationships before loading course data.
+// Identify missing prerequisites and courses that reference themselves.
 bool validatePrerequisites(const vector<Course>& rawCourses) {
 
     bool valid = true;
@@ -278,7 +282,8 @@ Course* searchCourse(HashTable& hashTable, const string& courseNumber) {
     return nullptr;
 }
 
-// Measure the hash Table search performance
+// Measure average hash table search time across five test rounds.
+// Repeat searches to evaluate lookup performance.
 
 double measureHashTableSearch(
     HashTable& hashTable,
@@ -337,7 +342,8 @@ Course* searchBST(BSTNode* root, const string& courseNumber) {
     return searchBST(root->right, courseNumber);
 }
 
-// Measure BST search performance
+// Measure average BST search time across five test rounds.
+// Use the same number of searches for comparison.
 double measureBSTSearch(
     BSTNode* root,
     const string& courseNumber,
