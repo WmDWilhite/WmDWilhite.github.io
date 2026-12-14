@@ -84,13 +84,7 @@ Working with this artifact wasn't as difficult as I had anticipated. It was inte
   
 ## Course Outcomes Supported
 
-**Outcome 3:** Applied algorithmic principles and evaluated the performance trade-offs between hash tables and binary search trees.
-
-**Outcome 4:** Used C++ programming techniques, data structures, and development tools to improve an existing software application.
-
-**Outcome 5:** Provided defensive programming, data integrity, and input validation. 
-
- Outcomes 1 and 2 were not directly addressed by this enhancement. 
+I believe I made good progress toward meeting the course outcomes I identified, which included outcomes 3, 4, and 5. The enhancements allowed me to demonstrate my ability to work with different data structures, implement searching algorithms, evaluate performance, and improve the reliability of an existing program. I also gained more experience testing code and correcting problems that came up during development. I don't think I need to make any major changes to my original outcome-coverage plan. Outcomes 1 and 2 were not directly addressed by this enhancement. 
 
 </section>
 
