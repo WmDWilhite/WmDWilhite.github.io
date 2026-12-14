@@ -73,7 +73,7 @@ public class DatabaseHelper extends SQLiteOpenHelper {
     // ------------------------------------------------
     // INPUT VALIDATION
     // ------------------------------------------------
-
+    
     private boolean isValidUsername(String username) {
         return username != null && !username.trim().isEmpty();
     }
@@ -81,7 +81,8 @@ public class DatabaseHelper extends SQLiteOpenHelper {
     private boolean isValidPassword(String password) {
         return password != null && !password.trim().isEmpty();
     }
-
+    // Validate inventory information before database operations.
+    // Require an item name and prevent negative inventory quantities.
     private boolean isValidItem(String itemName, int quantity) {
         return itemName != null
                 && !itemName.trim().isEmpty()
@@ -241,7 +242,8 @@ public class DatabaseHelper extends SQLiteOpenHelper {
     // ------------------------------------------------
     // INVENTORY SEARCH AND FILTERING
     // ------------------------------------------------
-
+    // Search inventory records by item name or description.
+    // Combine search criteria with the selected stock status filter.
     public List<InventoryItem> getFilteredItems(
             String searchText, String stockFilter) {
 
@@ -364,7 +366,8 @@ public class DatabaseHelper extends SQLiteOpenHelper {
     public int getOutOfStockCount() {
         return getInventoryCount(COLUMN_QUANTITY + " = 0");
     }
-    //Low stock count method
+    // Count inventory records with quantities between 1 and 3.
+    // These records are considered low stock for reporting.
     public int getLowStockCount() {
         return getInventoryCount(
                 COLUMN_QUANTITY + " > 0 AND " +
@@ -425,7 +428,8 @@ public class DatabaseHelper extends SQLiteOpenHelper {
         return getAllItems();
     }
 
-    // Retrieve Low Stock Items
+    // Retrieve inventory items with quantities between 1 and 3.
+    // These records are displayed in the inventory low-stock alert.
     public List<InventoryItem> getLowStockItems() {
         return queryInventory(
                 COLUMN_QUANTITY + " > 0 AND " +
