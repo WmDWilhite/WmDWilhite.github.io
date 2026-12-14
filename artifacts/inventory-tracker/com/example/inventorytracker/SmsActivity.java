@@ -12,14 +12,23 @@ import android.widget.Toast;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.app.ActivityCompat;
 import androidx.core.content.ContextCompat;
-
+/**
+ * SmsActivity manages SMS notification functionality for the
+ * Inventory Tracker application.
+ * It allows users to request SMS permissions, send test
+ * notifications, and view their current permission status.
+ */
 public class SmsActivity extends AppCompatActivity {
-
+    // Unique request code used to identify the SMS permission request.
     private static final int SMS_PERMISSION_CODE = 100;
-
+    // References to the buttons and status message displayed on the SMS screen.
     private Button permissionButton, testButton, cancelButton;
     private TextView statusMessage;
-
+    /**
+     * Initializes the SMS screen, connects interface elements,
+     * displays the current permission status, and configures
+     * button click listeners.
+     */
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -91,6 +100,7 @@ public class SmsActivity extends AppCompatActivity {
             } else {
                 Toast.makeText(this, "SMS permission denied.", Toast.LENGTH_SHORT).show();
             }
+            // Refresh the displayed permission status after the request is processed.
             updatePermissionStatus();
         }
     }
