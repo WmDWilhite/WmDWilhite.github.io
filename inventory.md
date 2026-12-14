@@ -8,9 +8,7 @@ permalink: /inventory/
 
 ## Artifact Description
 
-The Inventory Tracker Application was originally developed in CS-360, Mobile Architecture and Programming. This Android application allows users to create accounts, authenticate into the system, and manage inventory records using an SQLite database.
-
-The original application demonstrated mobile application development, object-oriented programming, database integration, and user interaction through an Android interface.
+​​The artifact I selected for this​ section of the ePortfolio is my Inventory Tracker Android application. This artifact was originally built as a requirement for the CS-360 ​course at SNHU​. This application ​allows users to​ keep track of a database ​inventory by adding​, removing, ​editing​, or ​deleting items​. I am uncertain of the exact timeframe in which the application was originally coded. The application was uploaded to a GitHub repository on Aug. 19, 2026.  
 
 </section>
 
@@ -26,9 +24,11 @@ The original application supported account creation, login functionality, invent
 
 ## Justification for Inclusion
 
-I selected this artifact because it demonstrates my understanding of software engineering and mobile application development. It combines user interface design, object-oriented programming, database operations, and application functionality into a single project.
+This artifact was chosen as ​it demonstrates my​ experience in the world of mobile application development. The tracker application is an opportunity to show that my programming skills have improved throughout my education. This project held great potential for looking back at an original code, identifying the areas where it could be improved in regard to organization, functionality, and usability.  
 
-Enhancing this application allowed me to build upon its original functionality while improving usability, data handling, validation, and the overall user experience.
+During the enhancement, I refactored parts of the application to create code that was easier to maintain. I added better input validation and exception handling. I improved the inventory management features through the addition of search and filtering options. One major improvement was the addition of an inventory reporting feature that displays totals, quantities, and in-stock information. A low-stock identification and alert system was also added to help users recognize when inventory is lacking.  
+
+These improvements are a demonstration of ​my ability to work with​ ​databases​, maintain, and organize existing code. The changes also improved the overall usability of the application. They are an illustration that software development is more than making an application work. Testing must be performed at every step to make certain that the code is functional. Best coding practices must be used to make sure that it is readable and useable by anyone that wishes to work on it in the future.  
 
 </section>
 
@@ -36,9 +36,7 @@ Enhancing this application allowed me to build upon its original functionality w
 
 ## Code Review Findings
 
-The original application provided a functional foundation for inventory management. The code review identified opportunities to improve how users searched and filtered inventory, monitored stock levels, and viewed inventory information.
-
-Additional opportunities included strengthening input validation, improving error handling, and expanding the application's reporting capabilities.
+The original application provided a functional foundation for inventory management. The code review identified opportunities to improve how users searched and filtered inventory, monitored stock levels, and viewed inventory information. Additional opportunities included strengthening input validation, improving error handling, and expanding the application's reporting capabilities.
 
 </section>
 
@@ -64,11 +62,11 @@ These enhancements improve the application's usability, reliability, and ability
 
 ## Reflection
 
-Enhancing the Inventory Tracker Application helped me better understand how individual software components work together to create a more complete and useful application. Rather than focusing only on adding features, I learned to consider how improvements affect usability, data accuracy, and overall application reliability.
+​​One of the biggest things I learned​ while completing the enhancements to this program was that it is very important to understand the existing code before attempting to modify it. Inline comments are extremely beneficial. When I originally created this application for my previous class, I mainly focused on functionality and working features. Looking at the code during the enhancement process was different because I had to consider how the code could be better organized and maintained. Making improvements without breaking the original functionality was also difficult in some places.  
 
-One of the challenges was implementing new functionality without disrupting the application's existing database operations and user interface. I had to troubleshoot issues, test changes, and make adjustments to ensure that the enhancements worked correctly.
+I also gained some experience understanding the ways that different parts of an application work together. I am in a full stack development class right now, and those lessons were closely aligned with the changes I made to this artifact. For example, adding the filters and searching functions to the application required changes to the database methods as well as InventoryListActivity. The addition of the reporting feature required retrieving information from the database and displaying it in the applications screens. This was an excellent lesson on how changes in one part of an application work in other parts of the application.  
 
-Through this process, I strengthened my skills in Android development, SQLite database management, input validation, debugging, and software testing. The completed application provides more useful inventory management capabilities than the original version.
+The enhancements to this artifact helped me to become better acquainted with working on existing code and altering it, rather than building something new. The project also showed me that software development can be an ongoing process.  
 
 </section>
 
@@ -91,15 +89,7 @@ Through this process, I strengthened my skills in Android development, SQLite da
 
 ## Course Outcomes Supported
 
-This artifact contributes to the following CS-499 course outcomes through its completed enhancements:
-
-**Outcome 2:** Clear and usable application interfaces that help users interact with inventory information.
-
-**Outcome 3:** Search, filtering, and sorting techniques used to organize and retrieve inventory records.
-
-**Outcome 4:** Use of Android development tools, SQLite, and software engineering techniques to improve application functionality.
-
-**Outcome 5:** Input validation, data integrity, and error handling to help protect application data and improve reliability.
+Working with this program met outcomes 2, 3, 4, and 5. I worked on ​improving the application's​ software design, modifying the original code, maintaining usability, and implementing new usable functions. The refactorization of the database code and the improvement of the input validation ​gave me a better​ ​understanding of how important it is to​ write reliable and maintainable software. Outcome 1 was not met by this project. The addition of filtering, search, inventory reporting, and low-stock alerts were ​a good opportunity to​ apply programming knowledge ​to an​ existing application
 
 </section>
 
