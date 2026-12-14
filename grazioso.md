@@ -107,7 +107,7 @@ The enhanced Grazioso Salvare project includes the dashboard, CRUD module, datas
 - [View Alternate CRUD Module](https://github.com/WmDWilhite/WmDWilhite.github.io/blob/main/artifacts/Grazioso%20Salvare/CRUD_Python_Module.py)
 - [Download Grazioso Salvare Project (ZIP)](https://raw.githubusercontent.com/WmDWilhite/WmDWilhite.github.io/main/artifacts/Grazioso%20Salvare/Grazioso%20Project-GitHub.zip)
 - [Download Original Grazioso Salvare Project (ZIP)](https://raw.githubusercontent.com/WmDWilhite/WmDWilhite.github.io/main/artifacts/Grazioso%20Salvare/CS-340-main.zip)
-[View Original Files](https://github.com/WmDWilhite/WmDWilhite.github.io/tree/main/artifacts/Grazioso%20Salvare/originalFiles/ProjectTwoDashboard.ipynb)
+- [View Original Dashboard Notebook](https://github.com/WmDWilhite/WmDWilhite.github.io/blob/main/artifacts/Grazioso%20Salvare/originalFiles/ProjectTwoDashboard.ipynb)
 
 ---
 </section>
