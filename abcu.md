@@ -99,6 +99,8 @@ The enhanced ABCU Course Planner project includes its C++ source code, course da
 - [View Project README](https://github.com/WmDWilhite/WmDWilhite.github.io/blob/main/artifacts/abcu-course-planner/README.md)
 - [Download ABCU Course Planner (ZIP)](https://raw.githubusercontent.com/WmDWilhite/WmDWilhite.github.io/main/artifacts/abcu-course-planner/ABCUCoursePlanner.zip)
 - [View the Original Files (ZIP)](https://github.com/WmDWilhite/WmDWilhite.github.io/blob/main/artifacts/abcu-course-planner/OriginalABCUCoursePlanner.zip)
+- [View Original Files](https://github.com/WmDWilhite/WmDWilhite.github.io/tree/main/artifacts/abcu-course-planner/originalFiles)
+
 </section>
 ---
 [← Return to ePortfolio Home]({{ '/' | relative_url }})
