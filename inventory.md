@@ -106,6 +106,7 @@ The enhanced Inventory Tracker application includes Java source files, Android X
 - [View Android Manifest](https://github.com/WmDWilhite/WmDWilhite.github.io/blob/main/artifacts/inventory-tracker/AndroidManifest.xml)
 - [Download Enhanced Inventory Tracker (ZIP)](https://github.com/WmDWilhite/WmDWilhite.github.io/raw/refs/heads/main/artifacts/inventory-tracker/InventoryTracker_Mod3.zip)
 - [Download original Files (ZIP)](https://github.com/WmDWilhite/WmDWilhite.github.io/blob/main/artifacts/inventory-tracker/CS-360-main.zip)
+- [View Original Files](https://github.com/WmDWilhite/WmDWilhite.github.io/tree/main/artifacts/inventory-tracker/originalFiles)
 
 </section>
 
